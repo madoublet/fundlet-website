@@ -84,6 +84,8 @@ Full detail: https://www.fundlet.app/pricing/
 - [How to Set Up Participant Milestones in Fundlet](https://www.fundlet.app/learn/participant-milestones/): Add medals and custom prize tiers to your fundraiser leaderboard to drive friendly competition and incentivize early sales.
 - [How to Choose What Your Progress Bar Tracks](https://www.fundlet.app/learn/progress-tracking/): Track your fundraiser's progress by payout, total revenue, or units sold — and have it update everywhere from the app to the storefront leaderboard.
 - [Learn Fundlet](https://www.fundlet.app/learn/): Step-by-step videos and guides for running fundraisers on Shopify or Square with Fundlet.
+- [How to Create a Donation Product for Your Shopify Fundraiser](https://www.fundlet.app/learn/create-donation-product/): Set up a donation product with multiple amounts as variants, add it to your campaign, and use a payout exception so 100% of every donation goes to the organization.
+- [How to Customize Shipping Rates for Your Shopify Fundraiser](https://www.fundlet.app/learn/customize-shipping-rates/): Show fundraiser-only shipping rates like free fundraiser pickup, and hide rates like express shipping, on fundraiser orders — without creating custom products or shipping profiles.
 
 ## Industry guides
 
