@@ -33,7 +33,7 @@ Full detail: https://www.fundlet.app/pricing/
 
 - [Home](https://www.fundlet.app/): what Fundlet does and who it is for
 - [Pricing](https://www.fundlet.app/pricing/): plans and limits
-- [FAQ](https://www.fundlet.app/faq/): 49 answered questions on campaigns, participants, payouts, and billing
+- [FAQ](https://www.fundlet.app/faq/): 50 answered questions on campaigns, participants, payouts, and billing
 - [Fundlet vs. other fundraising options](https://www.fundlet.app/compare/): how Fundlet differs from fundraising companies, donation platforms, and generic Shopify apps
 - [Discover Fundlet for your Shop](https://www.fundlet.app/discover/): index of the per-industry guides below, grouped by what the shop sells
 - [Discover Fundlet for your Organization](https://www.fundlet.app/discover-organizations/): index of the organization guides below, grouped by kind of group
@@ -70,7 +70,6 @@ Full detail: https://www.fundlet.app/pricing/
 - [How to Group Participants in Fundlet](https://www.fundlet.app/learn/group-participants/): Organize your fundraiser participants into groups to make browsing and searching easier for shoppers and self-registering participants.
 - [How to Require and Search Participants](https://www.fundlet.app/learn/require-and-search-participants/): Enable participant selection on your fundraiser so shoppers must choose a participant at checkout, with a search field to find them quickly.
 - [How to Use Participants as Metaobjects](https://www.fundlet.app/learn/participants-as-metaobjects/): Scale your Fundlet fundraiser to 50–250+ participants using Shopify metaobjects, which store participant data in a more flexible and integration-friendly format.
-- [Learn how to build amazing Shopify Fundraisers](https://www.fundlet.app/learn/shopify/): Watch our videos to learn how to build amazing Fundraisers using Fundlet for Shopify.
 - [Learn how to build amazing Square Fundraisers](https://www.fundlet.app/learn/square/): Watch our videos to learn how to build amazing Fundraisers using Fundlet for Square.
 - [How to Customize Campaign Colors in Fundlet](https://www.fundlet.app/learn/customize-campaign-colors/): Personalize your campaign's colors to match the branding of the school, team, or organization you're fundraising for — no new theme template required.
 - [How to Create a Secondary Description for Products in Fundlet](https://www.fundlet.app/learn/create-secondary-description/): Add callout text beneath a product name to highlight discounts, dietary info, or anything else worth calling out — then style it to match your campaign.
@@ -86,6 +85,8 @@ Full detail: https://www.fundlet.app/pricing/
 - [Learn Fundlet](https://www.fundlet.app/learn/): Step-by-step videos and guides for running fundraisers on Shopify or Square with Fundlet.
 - [How to Create a Donation Product for Your Shopify Fundraiser](https://www.fundlet.app/learn/create-donation-product/): Set up a donation product with multiple amounts as variants, add it to your campaign, and use a payout exception so 100% of every donation goes to the organization.
 - [How to Customize Shipping Rates for Your Shopify Fundraiser](https://www.fundlet.app/learn/customize-shipping-rates/): Show fundraiser-only shipping rates like free fundraiser pickup, and hide rates like express shipping, on fundraiser orders — without creating custom products or shipping profiles.
+- [How to Show Only the Fundraiser Image in Shared Link Previews](https://www.fundlet.app/learn/fundraiser-share-image/): Stop shared fundraiser links from showing your store's default image next to the campaign image in iMessage, Facebook, and other link previews.
+- [Learn how to build amazing Shopify Fundraisers](https://www.fundlet.app/learn/shopify/): Watch our videos and read our guides to learn how to build amazing Fundraisers using Fundlet for Shopify.
 
 ## Industry guides
 

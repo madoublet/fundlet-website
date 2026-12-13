@@ -19,8 +19,12 @@ title: Base
                 </div>
             </div>
         </section>
+        <div class="learn-tabs" role="tablist" aria-label="Tutorial type">
+            <button class="learn-tab" id="tab-videos" role="tab" aria-controls="panel-videos" aria-selected="true" data-tab="videos">Videos</button>
+            <button class="learn-tab" id="tab-guides" role="tab" aria-controls="panel-guides" aria-selected="false" data-tab="guides" tabindex="-1">Guides</button>
+        </div>
         <div class="page-one-column">
-
+            <div class="learn-panel" id="panel-videos" role="tabpanel" aria-labelledby="tab-videos">
 
             <div class="page-feature">
                 <div>
@@ -1056,10 +1060,60 @@ title: Base
                 </div>
             </div>
 
+            </div>
+            <!-- /videos -->
+
+            <div class="learn-panel" id="panel-guides" role="tabpanel" aria-labelledby="tab-guides" hidden>
+                <div class="learn-guides">
+
+                    <a class="learn-guide" href="/learn/fundraiser-share-image">
+                        <span class="eyebrow plain">Theme</span>
+                        <h2>Show the Fundraiser Image in Shared Links</h2>
+                        <p>Make fundraiser links show only the campaign image in iMessage, Facebook, and other link previews.</p>
+                        <ul>
+                            <li>No more two images side by side</li>
+                            <li>Only affects fundraiser pages</li>
+                            <li>One small theme edit</li>
+                        </ul>
+                        <span class="learn-guide-cta">Read the guide &rarr;</span>
+                    </a>
+
+                </div>
+            </div>
+            <!-- /guides -->
+
         </div>
         <!-- /page-one-column -->
 
         {% include "footer.njk" %}
+
+        <script>
+            (function () {
+                var tabs = document.querySelectorAll('.learn-tab');
+
+                function show(name, updateHash) {
+                    tabs.forEach(function (tab) {
+                        var active = tab.dataset.tab === name;
+                        tab.setAttribute('aria-selected', active);
+                        tab.tabIndex = active ? 0 : -1;
+                        document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
+                    });
+                    if (updateHash) history.replaceState(null, '', name === 'videos' ? location.pathname : '#' + name);
+                }
+
+                tabs.forEach(function (tab, i) {
+                    tab.addEventListener('click', function () { show(tab.dataset.tab, true); });
+                    tab.addEventListener('keydown', function (e) {
+                        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+                        var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+                        next.focus();
+                        show(next.dataset.tab, true);
+                    });
+                });
+
+                if (location.hash === '#guides') show('guides', false);
+            })();
+        </script>
 
     </body>
 </html>

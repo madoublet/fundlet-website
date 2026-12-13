@@ -270,8 +270,56 @@
   text-transform:uppercase;color:var(--muted);margin:0;
 }
 
+/* Videos / Guides tabs */
+.learn-tabs{
+  display:flex;gap:6px;
+  max-width:var(--maxw);margin:-24px auto 32px;padding:0 32px;
+}
+.learn-tab{
+  font:inherit;font-size:15px;font-weight:600;
+  padding:9px 18px;border-radius:999px;cursor:pointer;
+  color:var(--ink-2);background:var(--paper);
+  border:1px solid var(--line-2);
+}
+.learn-tab:hover{color:var(--ink);border-color:var(--ink-2)}
+.learn-tab[aria-selected="true"]{color:var(--on-panel);background:var(--panel);border-color:var(--panel)}
+.learn-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Guides: card grid for written-only tutorials */
+.learn-guides{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px;
+  max-width:var(--maxw);margin:0 auto;padding:8px 32px 80px;
+}
+.learn-guide{
+  display:flex;flex-direction:column;
+  padding:28px;border-radius:var(--r);
+  background:var(--paper);border:1px solid var(--line-2);
+  box-shadow:0 24px 50px -40px oklch(0.3 0.02 80 / .4);
+  transition:border-color .15s, transform .15s;
+}
+.learn-guide:hover{border-color:var(--accent);transform:translateY(-2px)}
+.learn-guide .eyebrow{margin-bottom:12px}
+.learn-guide h2{
+  font-size:22px;font-weight:800;letter-spacing:-0.02em;line-height:1.2;
+  color:var(--ink);margin:0 0 10px;
+}
+.learn-guide p{font-size:15px;line-height:1.6;color:var(--ink-2);margin:0 0 14px}
+.learn-guide ul{margin:0 0 20px;display:flex;flex-direction:column;gap:6px}
+.learn-guide li{
+  font-size:14.5px;line-height:1.5;color:var(--ink-2);
+  padding-left:20px;position:relative;
+}
+.learn-guide li::before{
+  content:"";position:absolute;left:0;top:7px;
+  width:6px;height:6px;border-radius:50%;background:var(--accent);
+}
+.learn-guide-cta{margin-top:auto;font-size:14.5px;font-weight:600;color:var(--accent-deep)}
+.learn-guide:hover .learn-guide-cta{color:var(--ink)}
+
 /* Mobile */
 @media (max-width:768px){
+  .learn-tabs{padding:0 20px;margin-bottom:20px}
+  .learn-guides{grid-template-columns:1fr;padding:0 20px 48px}
   .page-feature{
     display:block;
     padding:48px 20px;

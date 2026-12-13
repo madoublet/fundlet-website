@@ -161,10 +161,6 @@
     <lastmod>2026-05-11T12:46:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://www.fundlet.app/learn/shopify/</loc>
-    <lastmod>2026-06-27T15:35:32.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://www.fundlet.app/learn/square/</loc>
     <lastmod>2026-06-27T15:35:32.000Z</lastmod>
   </url>
@@ -247,10 +243,6 @@
   <url>
     <loc>https://www.fundlet.app/compare/</loc>
     <lastmod>2026-10-26T01:17:30.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.fundlet.app/faq/</loc>
-    <lastmod>2026-10-23T22:13:15.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/discover/</loc>
@@ -342,10 +334,22 @@
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/create-donation-product/</loc>
-    <lastmod>2026-12-04T04:03:30.533Z</lastmod>
+    <lastmod>2026-12-04T04:07:23.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/customize-shipping-rates/</loc>
-    <lastmod>2026-12-04T04:06:42.212Z</lastmod>
+    <lastmod>2026-12-04T04:07:23.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/faq/</loc>
+    <lastmod>2026-10-23T22:13:15.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/fundraiser-share-image/</loc>
+    <lastmod>2026-12-13T18:57:15.628Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/shopify/</loc>
+    <lastmod>2026-06-27T15:35:32.000Z</lastmod>
   </url>
 </urlset>

@@ -181,6 +181,20 @@ Changes made to the Header section are applied across your entire website. To hi
 </details>
 
 <details class="faq-item">
+<summary>Why does my fundraiser link show two images (or my store's image) when shared?</summary>
+
+**Short answer:** Your theme adds your store's default sharing image to every page, and Fundlet adds the campaign image to fundraiser pages. A small theme edit makes fundraiser links show only the campaign image.
+
+**Details:**
+
+Link previews in iMessage, Facebook, and Slack use the page's `og:image` tag. On fundraiser pages there are two of these tags, so some apps show both images side by side and others show only the store's image. Fundlet fixes this automatically for apps like iMessage. For apps like Facebook, you'll need a short theme edit, and it only affects fundraiser pages.
+
+📖 **Read:**
+- [How to Show Only the Fundraiser Image in Shared Link Previews](/learn/fundraiser-share-image)
+
+</details>
+
+<details class="faq-item">
 <summary>How do I add my products to the campaign pages?</summary>
 
 **Short answer:** Add your products to the specific collection the campaign page is configured to pull from.

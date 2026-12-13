@@ -4,18 +4,18 @@
     <head><meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Fundlet — Learn how to build amazing Shopify Fundraisers</title>
-<meta name="description" content="Watch our videos to learn how to build amazing Fundraisers using Fundlet for Shopify." />
+<meta name="description" content="Watch our videos and read our guides to learn how to build amazing Fundraisers using Fundlet for Shopify." />
 <link rel="canonical" href="https://www.fundlet.app/learn/shopify/" />
 
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Fundlet" />
 <meta property="og:title" content="Fundlet — Learn how to build amazing Shopify Fundraisers" />
-<meta property="og:description" content="Watch our videos to learn how to build amazing Fundraisers using Fundlet for Shopify." />
+<meta property="og:description" content="Watch our videos and read our guides to learn how to build amazing Fundraisers using Fundlet for Shopify." />
 <meta property="og:url" content="https://www.fundlet.app/learn/shopify/" />
 <meta property="og:image" content="https://www.fundlet.app/resources/img/tracking-dashboard.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Fundlet — Learn how to build amazing Shopify Fundraisers" />
-<meta name="twitter:description" content="Watch our videos to learn how to build amazing Fundraisers using Fundlet for Shopify." />
+<meta name="twitter:description" content="Watch our videos and read our guides to learn how to build amazing Fundraisers using Fundlet for Shopify." />
 <meta name="twitter:image" content="https://www.fundlet.app/resources/img/tracking-dashboard.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -159,12 +159,16 @@
                 <div class="sec-head">
                     <span class="eyebrow">Tutorials</span>
                     <h1>Learn how to build amazing Shopify Fundraisers</h1>
-                    <p class="lede">Watch our videos to learn how to build amazing Fundraisers using Fundlet for Shopify.</p>
+                    <p class="lede">Watch our videos and read our guides to learn how to build amazing Fundraisers using Fundlet for Shopify.</p>
                 </div>
             </div>
         </section>
+        <div class="learn-tabs" role="tablist" aria-label="Tutorial type">
+            <button class="learn-tab" id="tab-videos" role="tab" aria-controls="panel-videos" aria-selected="true" data-tab="videos">Videos</button>
+            <button class="learn-tab" id="tab-guides" role="tab" aria-controls="panel-guides" aria-selected="false" data-tab="guides" tabindex="-1">Guides</button>
+        </div>
         <div class="page-one-column">
-
+            <div class="learn-panel" id="panel-videos" role="tabpanel" aria-labelledby="tab-videos">
 
             <div class="page-feature">
                 <div>
@@ -1200,6 +1204,28 @@
                 </div>
             </div>
 
+            </div>
+            <!-- /videos -->
+
+            <div class="learn-panel" id="panel-guides" role="tabpanel" aria-labelledby="tab-guides" hidden>
+                <div class="learn-guides">
+
+                    <a class="learn-guide" href="/learn/fundraiser-share-image">
+                        <span class="eyebrow plain">Theme</span>
+                        <h2>Show the Fundraiser Image in Shared Links</h2>
+                        <p>Make fundraiser links show only the campaign image in iMessage, Facebook, and other link previews.</p>
+                        <ul>
+                            <li>No more two images side by side</li>
+                            <li>Only affects fundraiser pages</li>
+                            <li>One small theme edit</li>
+                        </ul>
+                        <span class="learn-guide-cta">Read the guide &rarr;</span>
+                    </a>
+
+                </div>
+            </div>
+            <!-- /guides -->
+
         </div>
         <!-- /page-one-column -->
 
@@ -1295,6 +1321,34 @@
   })();
 </script>
 
+
+        <script>
+            (function () {
+                var tabs = document.querySelectorAll('.learn-tab');
+
+                function show(name, updateHash) {
+                    tabs.forEach(function (tab) {
+                        var active = tab.dataset.tab === name;
+                        tab.setAttribute('aria-selected', active);
+                        tab.tabIndex = active ? 0 : -1;
+                        document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
+                    });
+                    if (updateHash) history.replaceState(null, '', name === 'videos' ? location.pathname : '#' + name);
+                }
+
+                tabs.forEach(function (tab, i) {
+                    tab.addEventListener('click', function () { show(tab.dataset.tab, true); });
+                    tab.addEventListener('keydown', function (e) {
+                        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+                        var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+                        next.focus();
+                        show(next.dataset.tab, true);
+                    });
+                });
+
+                if (location.hash === '#guides') show('guides', false);
+            })();
+        </script>
 
     </body>
 </html>
