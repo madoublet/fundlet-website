@@ -2,6 +2,7 @@
 layout: page.njk
 title: How to Add an Existing Order to a Fundlet Campaign
 description: Retroactively tag any Shopify order so it appears as part of a campaign — useful when a supporter bought directly from your store instead of through the campaign page.
+dateModified: 2026-12-13
 ---
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/E6uxXRt4REo" frameborder="0" allowfullscreen></iframe>
@@ -11,6 +12,8 @@ description: Retroactively tag any Shopify order so it appears as part of a camp
 ## Overview
 
 If someone purchases directly from your store without going through a campaign link, you can retroactively tag that order so it counts toward a campaign. This is done by adding Shopify order tags directly to the order.
+
+You can also do this from inside Fundlet, without editing tags, using **More actions → Add Order to Campaign** on the campaign dashboard. That's also where you can change an order's participant or remove an order. See [Add, Reassign, or Remove Orders](/learn/change-or-remove-campaign-orders).
 
 ---
 

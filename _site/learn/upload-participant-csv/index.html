@@ -3,18 +3,18 @@
 <head><meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Fundlet — How to Upload Participants via CSV</title>
-<meta name="description" content="Quickly add multiple participants to a campaign at once by uploading a CSV file with a name and email column." />
+<meta name="description" content="Quickly add multiple participants to a campaign at once by uploading a CSV file, and send each one a welcome email with their personal link." />
 <link rel="canonical" href="https://www.fundlet.app/learn/upload-participant-csv/" />
 
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Fundlet" />
 <meta property="og:title" content="Fundlet — How to Upload Participants via CSV" />
-<meta property="og:description" content="Quickly add multiple participants to a campaign at once by uploading a CSV file with a name and email column." />
+<meta property="og:description" content="Quickly add multiple participants to a campaign at once by uploading a CSV file, and send each one a welcome email with their personal link." />
 <meta property="og:url" content="https://www.fundlet.app/learn/upload-participant-csv/" />
 <meta property="og:image" content="https://www.fundlet.app/resources/img/tracking-dashboard.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Fundlet — How to Upload Participants via CSV" />
-<meta name="twitter:description" content="Quickly add multiple participants to a campaign at once by uploading a CSV file with a name and email column." />
+<meta name="twitter:description" content="Quickly add multiple participants to a campaign at once by uploading a CSV file, and send each one a welcome email with their personal link." />
 <meta name="twitter:image" content="https://www.fundlet.app/resources/img/tracking-dashboard.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -56,10 +56,10 @@
     {
       "@id": "https://www.fundlet.app/learn/upload-participant-csv/#tutorial",
       "name": "How to Upload Participants via CSV",
-      "description": "Quickly add multiple participants to a campaign at once by uploading a CSV file with a name and email column.",
+      "description": "Quickly add multiple participants to a campaign at once by uploading a CSV file, and send each one a welcome email with their personal link.",
       "url": "https://www.fundlet.app/learn/upload-participant-csv/",
       "datePublished": "2026-05-11T12:41:30.042Z",
-      "dateModified": "2026-05-11T12:46:00.000Z",
+      "dateModified": "2026-12-13T00:00:00.000Z",
       "publisher": {
         "@id": "https://www.fundlet.app/#organization"
       },
@@ -72,26 +72,32 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Prepare Your CSV",
-          "text": "At minimum, your CSV needs two columns: name,email Alex Johnson,alex@example.com Jordan Smith,jordan@example.com If you use participant groups, add a group column and it will be filled in automatically during the upload."
+          "text": "At minimum, your CSV needs a Name column. Add an Email column if you want to send welcome emails: name,email Alex Johnson,alex@example.com Jordan Smith,jordan@example.com If you use participant groups, add a group column and it will be filled in automatically during the upload. Not sure about the format? Click Download sample CSV in the upload dialog to get a template."
         },
         {
           "@type": "HowToStep",
           "position": 2,
           "name": "Upload the CSV",
-          "text": "In the Fundlet app, open your campaign and go to Edit Campaign . Click Upload Participant and then Add Files . Select your CSV file. Fundlet will show a preview of the participants it found."
+          "text": "In the Fundlet app, go to Campaigns and open your campaign. Click More actions → Manage Participants . Click More actions → Upload CSV . Select your CSV file. Fundlet shows a preview of the participants it found."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Add Participants and Save",
-          "text": "Click Add Participants . Scroll down to confirm everyone has been added, then hit Save . Each participant's referral link is generated automatically as part of the import."
+          "name": "Choose Whether to Send Welcome Emails",
+          "text": "Check Send welcome email to email each participant the same welcome message they'd get if they signed up from the storefront, including their personal link. Only rows with an email address get a welcome email. The rest are added without one. Welcome emails are capped per day across your whole shop. If the upload has more email addresses than the cap allows, the extra participants are still added but don't get an email. If notification emails are turned off in Settings , no welcome emails are sent. You can edit the welcome message in Settings ."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Add Participants",
+          "text": "Click Add Participants and keep the window open until the upload finishes. Fundlet shows how many participants were added and how many welcome emails were sent. Each participant's code and referral link are generated automatically as part of the import. Notes Adding one participant by hand? Click Add Participant on the Manage Participants page. Check Send welcome email to email them their link. Organizers can also import participants from a shared campaign dashboard . If you'd like help setting this up, contact us and we'll walk you through it."
         }
       ],
       "totalTime": "PT10M",
       "video": {
         "@type": "VideoObject",
         "name": "How to Upload Participants via CSV",
-        "description": "Quickly add multiple participants to a campaign at once by uploading a CSV file with a name and email column.",
+        "description": "Quickly add multiple participants to a campaign at once by uploading a CSV file, and send each one a welcome email with their personal link.",
         "thumbnailUrl": "https://i.ytimg.com/vi/jLN3QxupJEM/maxresdefault.jpg",
         "embedUrl": "https://www.youtube.com/embed/jLN3QxupJEM",
         "contentUrl": "https://www.youtube.com/watch?v=jLN3QxupJEM",
@@ -229,7 +235,7 @@
     <div class="sec-head">
       <span class="eyebrow">Fundlet</span>
       <h1>How to Upload Participants via CSV</h1>
-      <p class="lede">Quickly add multiple participants to a campaign at once by uploading a CSV file with a name and email column.</p>
+      <p class="lede">Quickly add multiple participants to a campaign at once by uploading a CSV file, and send each one a welcome email with their personal link.</p>
     </div>
   </div>
 </section>
@@ -239,27 +245,46 @@
     <iframe width="560" height="315" src="https://www.youtube.com/embed/jLN3QxupJEM" frameborder="0" allowfullscreen></iframe>
 <hr>
 <h2>Overview</h2>
-<p>Instead of adding participants one by one, you can upload a CSV to add everyone at once. The only required columns are <strong>name</strong> and <strong>email</strong>. If you use groups, you can include an optional <strong>group</strong> column as well.</p>
+<p>Instead of adding participants one by one, you can upload a CSV to add everyone at once. The only required column is <strong>Name</strong>. You can also include <strong>Email</strong> and, if you use groups, <strong>Group</strong>.</p>
+<p>You can send each participant a welcome email with their personal fundraising link as part of the upload.</p>
 <hr>
 <h2>Step 1: Prepare Your CSV</h2>
-<p>At minimum, your CSV needs two columns:</p>
+<p>At minimum, your CSV needs a Name column. Add an Email column if you want to send welcome emails:</p>
 <pre><code>name,email
 Alex Johnson,alex@example.com
 Jordan Smith,jordan@example.com
 </code></pre>
 <p>If you use participant groups, add a <code>group</code> column and it will be filled in automatically during the upload.</p>
+<p>Not sure about the format? Click <strong>Download sample CSV</strong> in the upload dialog to get a template.</p>
 <hr>
 <h2>Step 2: Upload the CSV</h2>
 <ol>
-<li>In the Fundlet app, open your campaign and go to <strong>Edit Campaign</strong>.</li>
-<li>Click <strong>Upload Participant</strong> and then <strong>Add Files</strong>.</li>
+<li>In the Fundlet app, go to <strong>Campaigns</strong> and open your campaign.</li>
+<li>Click <strong>More actions → Manage Participants</strong>.</li>
+<li>Click <strong>More actions → Upload CSV</strong>.</li>
 <li>Select your CSV file.</li>
 </ol>
-<p>Fundlet will show a preview of the participants it found.</p>
+<p>Fundlet shows a preview of the participants it found.</p>
 <hr>
-<h2>Step 3: Add Participants and Save</h2>
-<p>Click <strong>Add Participants</strong>. Scroll down to confirm everyone has been added, then hit <strong>Save</strong>.</p>
-<p>Each participant's referral link is generated automatically as part of the import.</p>
+<h2>Step 3: Choose Whether to Send Welcome Emails</h2>
+<p>Check <strong>Send welcome email</strong> to email each participant the same welcome message they'd get if they signed up from the storefront, including their personal link.</p>
+<ul>
+<li>Only rows with an email address get a welcome email. The rest are added without one.</li>
+<li>Welcome emails are capped per day across your whole shop. If the upload has more email addresses than the cap allows, the extra participants are still added but don't get an email.</li>
+<li>If notification emails are turned off in <strong>Settings</strong>, no welcome emails are sent.</li>
+</ul>
+<p>You can edit the welcome message in <strong>Settings</strong>.</p>
+<hr>
+<h2>Step 4: Add Participants</h2>
+<p>Click <strong>Add Participants</strong> and keep the window open until the upload finishes. Fundlet shows how many participants were added and how many welcome emails were sent.</p>
+<p>Each participant's code and referral link are generated automatically as part of the import.</p>
+<hr>
+<h2>Notes</h2>
+<ul>
+<li>Adding one participant by hand? Click <strong>Add Participant</strong> on the <strong>Manage Participants</strong> page. Check <strong>Send welcome email</strong> to email them their link.</li>
+<li>Organizers can also import participants from a <a href="/learn/share-campaign-dashboard">shared campaign dashboard</a>.</li>
+<li>If you'd like help setting this up, <a href="/contact">contact us</a> and we'll walk you through it.</li>
+</ul>
 
   </div>
 </div>

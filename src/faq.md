@@ -76,12 +76,12 @@ Once activated, Fundlet automatically creates a discount code for order tracking
 <details class="faq-item">
 <summary>What is the campaign limit?</summary>
 
-**Short answer:** Paid plans allow unlimited campaigns; the free plan allows up to 2 active campaigns.
+**Short answer:** Paid plans allow unlimited campaigns; the free plan allows 1 active campaign.
 
 **Details:**
 
 - **Paid plans:** Unlimited active campaigns  
-- **Free plan:** 2 active campaigns  
+- **Free plan:** 1 active campaign  
 
 Inactive campaigns do not count toward your plan limits.
 
@@ -142,6 +142,9 @@ This is common with sizing charts, colors, or style-specific imagery.
 📺 **Watch:**  
 - [Setup Your Storefront (Part 2)](https://www.youtube.com/watch?v=KLyatXgPyac)
 
+📖 **Read:**
+- [Fix Common Problems with Your Campaign Page](/learn/troubleshoot-campaign-page)
+
 </details>
 
 <details class="faq-item">
@@ -156,6 +159,9 @@ The functionality is the same—the label was updated by Shopify.
 📺 **Watch:**
 - [Create Custom Theme Templates](https://www.youtube.com/watch?v=FGiM4CfIa4I)
 
+📖 **Read:**
+- [Fix Common Problems with Your Campaign Page](/learn/troubleshoot-campaign-page)
+
 </details>
 
 <details class="faq-item">
@@ -167,16 +173,22 @@ The functionality is the same—the label was updated by Shopify.
 
 When a theme is changed or updated, the campaign template configuration is lost. Set up the template again in the Shopify Theme Editor and the page should display correctly.
 
+📖 **Read:**
+- [Fix Common Problems with Your Campaign Page](/learn/troubleshoot-campaign-page)
+
 </details>
 
 <details class="faq-item">
 <summary>How do I hide my store's header and footer to keep the fundraiser page simpler?</summary>
 
-**Short answer:** Only modify the **Template** portion of the theme editor—not the Header section.
+**Short answer:** Add the **Fundlet Header** block to your campaign template and check **Hide Header?** and **Hide Footer?**.
 
 **Details:**
 
-Changes made to the Header section are applied across your entire website. To hide the header and footer only on the fundraiser page, limit your edits to the Template section of the Shopify Theme Editor.
+The Fundlet Header block replaces your store's header and footer on the campaign page with your logo and Fundlet's built-in cart. Make the change in the campaign template, not your theme's Header section, because changes to the Header section apply across your entire website.
+
+📖 **Read:**
+- [Hide Your Store's Header and Footer on a Fundraiser Page](/learn/hide-store-header-footer)
 
 </details>
 
@@ -219,6 +231,9 @@ Two things to check:
 
 If products are published and still missing, confirm the campaign is pointed at the collection the products actually belong to.
 
+📖 **Read:**
+- [Fix Common Problems with Your Campaign Page](/learn/troubleshoot-campaign-page)
+
 </details>
 
 <details class="faq-item">
@@ -229,6 +244,9 @@ If products are published and still missing, confirm the campaign is pointed at 
 **Details:**
 
 The Fundlet Product block feature requires a modern Shopify theme. If you are using an older theme, you will need to upgrade to a supported theme to use this feature.
+
+📖 **Read:**
+- [Fix Common Problems with Your Campaign Page](/learn/troubleshoot-campaign-page)
 
 </details>
 
@@ -266,6 +284,123 @@ This video walks through:
 
 </details>
 
+<details class="faq-item">
+<summary>How do I get on the free plan?</summary>
+
+**Short answer:** You don't need to select anything. If you haven't subscribed to a paid plan, Fundlet runs on the free plan.
+
+**Details:**
+
+The free plan lets you run 1 active campaign. You can create as many draft campaigns as you like. When you're ready for more, go to **Manage Plan** in the Fundlet app and click **Select Plan** on a paid plan.
+
+</details>
+
+<details class="faq-item">
+<summary>My campaign shows as Draft. How do I activate it?</summary>
+
+**Short answer:** Open the campaign in Fundlet and click **Activate** at the top of the page.
+
+**Details:**
+
+Draft campaigns aren't visible on your store. Clicking **Activate** opens a dialog where you can optionally email the organizer, then click **Activate** to publish it.
+
+If the button says **Subscribe to Activate**, you've reached your plan's limit of active campaigns. Deactivate another campaign or choose a paid plan under **Manage Plan**.
+
+📖 **Read:**
+- [Customize the Emails Fundlet Sends](/learn/customize-fundlet-emails)
+
+</details>
+
+<details class="faq-item">
+<summary>Can I show the campaign page before it starts, but stop people from buying until then?</summary>
+
+**Short answer:** Yes. Set a begin date on the campaign and activate it. Until the begin date, the page shows a "Coming soon" countdown and hides the products.
+
+**Details:**
+
+In the campaign editor, check **Set campaign visibility** under **Campaign Dates** and choose a **Begin Date** and **End Date**. Shopping opens automatically at the begin date. After the end date, the page shows that the campaign isn't active and products are hidden again.
+
+📖 **Read:**
+- [Show a "Coming Soon" Fundraiser Page](/learn/schedule-fundraiser-launch)
+
+</details>
+
+<details class="faq-item">
+<summary>Can a campaign include both collections and individual products?</summary>
+
+**Short answer:** Yes. A campaign can have a default collection, additional collections and individually picked products, all at once.
+
+**Details:**
+
+In the campaign editor, set the **Default Collection**, add more under **Additional Collections**, and add single products under **Products**. Picking individual products works well for unlisted products, which don't appear in collections.
+
+📖 **Read:**
+- [Use Unlisted Shopify Products](/learn/unlisted-shopify-products)
+
+</details>
+
+<details class="faq-item">
+<summary>Can I give a campaign its own URL, like /pages/spring-concert?</summary>
+
+**Short answer:** Not directly, but a Shopify URL redirect gets you the same result.
+
+**Details:**
+
+Campaign pages live at `/pages/fundlet/` followed by the campaign code. You can change the `fundlet` part for all campaigns under **URL Handle** in **Settings**, choosing from `fundlet`, `campaigns` or `fundraisers`.
+
+For a custom address for one campaign, create a URL redirect in your Shopify admin (search for "URL redirects"), from your custom path (for example `/pages/spring-concert`) to the campaign's page. Share participant links as Fundlet gives them, so each participant still gets credit.
+
+</details>
+
+<details class="faq-item">
+<summary>How do I add a text section to the campaign page?</summary>
+
+**Short answer:** Open the campaign template in the theme editor and add a text section from your theme, such as **Rich text**.
+
+**Details:**
+
+For content beyond the campaign description, like an FAQ, a schedule or a video, add a section from your theme to the campaign template. It appears on every campaign that uses that template, so give a campaign its own template if the text is specific to it.
+
+To add a short note under a single product, such as dietary information, use a secondary description.
+
+📖 **Read:**
+- [Create Custom Theme Templates](/learn/create-custom-theme-templates)
+- [Create a Secondary Description](/learn/create-secondary-description)
+
+</details>
+
+<details class="faq-item">
+<summary>Will product option apps (file uploads, personalization) work in the Fundlet product popup?</summary>
+
+**Short answer:** Usually not. Apps that add fields to your theme's product page don't run inside the Fundlet popup.
+
+**Details:**
+
+You have two options:
+
+- Use Fundlet's custom fields to collect text or a choice from a list.
+- Send supporters to your regular product page, where the option app works, and add the **Fundlet Product** block there so the sale is still credited.
+
+📖 **Read:**
+- [Set Up Custom Fields](/learn/setup-custom-fields)
+- [Use an Existing Product Page](/learn/use-existing-product-page)
+
+</details>
+
+<details class="faq-item">
+<summary>How do I stop fake campaigns and participants from signing up?</summary>
+
+**Short answer:** Turn on Cloudflare Turnstile under **Bot Protection** in **Settings**, then delete the fake sign-ups.
+
+**Details:**
+
+Turnstile stops bots from submitting the campaign onboard form and the participant form. Fake campaigns show as **Needs review** in your campaign list and aren't live, so you can delete them with **Delete campaign**.
+
+📖 **Read:**
+- [Stop Spam Campaign and Participant Sign-Ups](/learn/stop-spam-signups)
+
+</details>
+
 ## Order Tracking and Discounts
 
 <details class="faq-item">
@@ -298,12 +433,15 @@ When an order comes in, Fundlet also applies Shopify order tags (e.g., `FUNDLET_
 **Details:**
 
 You can:
-- Enable **discount stacking** on both discounts
+- Set both discounts to combine in Shopify's **Combinations** settings
 - Use **unlisted fundraiser products** to avoid conflicts
 
 📺 **Watch:**  
 - [Use Discount Codes](https://www.youtube.com/watch?v=sNinQc-WOGQ)  
 - [Use Unlisted Shopify Products](https://www.youtube.com/watch?v=le_kiVkm7c8)
+
+📖 **Read:**
+- [Use Shopify Automatic Discounts with Your Fundraiser](/learn/automatic-discounts)
 
 </details>
 
@@ -319,8 +457,27 @@ This is useful when:
 - A participant wasn’t properly attributed
 - An order needs correction
 
+You can do this in the Fundlet app with **More actions → Add Order to Campaign** on the campaign dashboard, or by adding the campaign's tag to the order in Shopify.
+
 📺 **Watch:**  
 - [Add an Existing Order to a Campaign](https://www.youtube.com/watch?v=E6uxXRt4REo)
+
+📖 **Read:**
+- [Add, Reassign, or Remove Orders](/learn/change-or-remove-campaign-orders)
+
+</details>
+
+<details class="faq-item">
+<summary>How do I move an order to a different participant or remove it from a fundraiser?</summary>
+
+**Short answer:** Open the campaign in Fundlet and use **More actions → Change Participant** or **More actions → Remove Order from Campaign**.
+
+**Details:**
+
+**Change Participant** credits every item on an order to the participant you choose, and updates both participants' totals. **Remove Order from Campaign** takes the order out of the campaign's totals and payout. Neither one cancels, refunds or edits the Shopify order. You can add a removed order back later with **Add Order to Campaign**.
+
+📖 **Read:**
+- [Add, Reassign, or Remove Orders](/learn/change-or-remove-campaign-orders)
 
 </details>
 
@@ -338,6 +495,67 @@ This:
 
 📺 **Watch:**  
 - [Setup Your Storefront (Part 2)](https://www.youtube.com/watch?v=KLyatXgPyac)
+
+📖 **Read:**
+- [Fix Common Problems with Your Campaign Page](/learn/troubleshoot-campaign-page)
+
+</details>
+
+<details class="faq-item">
+<summary>Why doesn't a purchase count after the supporter browses away from the campaign page?</summary>
+
+**Short answer:** Items added from the campaign page are always credited. Whether other items count depends on the campaign's settings.
+
+**Details:**
+
+If **Exclude items not directly added from campaign** is on, items added from your regular store pages don't count, unless you also turn on **Also count campaign products added from elsewhere in the store**.
+
+To bring supporters back, add the **Fundlet Return Dialog** to your other pages. To let them shop your whole store and still credit the fundraiser, add the **Fundlet Shop Site Button** to the campaign page.
+
+📖 **Read:**
+- [Help Supporters Get Back to Your Fundraiser Page](/learn/return-to-campaign)
+- [Choose Which Sales Count](/learn/choose-which-sales-count)
+
+</details>
+
+<details class="faq-item">
+<summary>How long does Fundlet remember which campaign a supporter came from?</summary>
+
+**Short answer:** As long as the items stay in their Shopify cart. Fundlet stores the campaign and participant on the cart itself.
+
+**Details:**
+
+When a supporter adds an item from the campaign page, Fundlet saves the campaign and participant codes on the cart and on the item, and they carry through to the order. Shopify keeps a cart for days, across tabs, as long as the supporter uses the same browser.
+
+The browser value `fundlet_campaign_expiry` isn't used for credit. It only controls the **Fundlet Return Dialog**, which offers a way back to the campaign for 15 minutes after a supporter leaves it, in that browser tab.
+
+📖 **Read:**
+- [Help Supporters Get Back to Your Fundraiser Page](/learn/return-to-campaign)
+
+</details>
+
+<details class="faq-item">
+<summary>Can I show the campaign in Shopify's order confirmation emails?</summary>
+
+**Short answer:** Partly. The campaign and participant codes are saved on the order, so your notification templates can show them.
+
+**Details:**
+
+Fundlet adds `Campaign` and `Participant` to the order's additional details, which notification templates can read with `attributes`. Each item also has `Campaign` and `Participant` line item properties. These are codes, not names. Fundlet doesn't store fields like the organization's EIN, so those aren't available. Test any template change by sending yourself a test notification.
+
+</details>
+
+<details class="faq-item">
+<summary>How do I offer school pickup only on fundraiser orders?</summary>
+
+**Short answer:** Create the pickup rate in Shopify, then list it as a fundraiser-only rate in Fundlet's **Settings**.
+
+**Details:**
+
+Fundraiser-only rates appear at checkout only on fundraiser orders, so the rest of your store keeps its normal shipping. You can also hide rates, like express shipping, on fundraiser orders only.
+
+📖 **Read:**
+- [Customize Shipping Rates for Fundraisers](/learn/customize-shipping-rates)
 
 </details>
 
@@ -397,7 +615,24 @@ This range provides:
 
 **Details:**
 
-When a supporter visits a participant's link, a discount code is applied that tags the session. You can configure a setting to either **include or exclude** items purchased off the campaign page when calculating attribution.
+When a supporter visits a participant's link, a discount code is applied that tags the session. You can configure a setting to either **include or exclude** items purchased off the campaign page when calculating attribution. With exclusion on, you can still count the campaign's own products when supporters add them from a regular product page.
+
+📖 **Read:**
+- [Choose Which Sales Count Toward Your Fundraiser](/learn/choose-which-sales-count)
+
+</details>
+
+<details class="faq-item">
+<summary>Do pending or authorized orders count toward the fundraiser?</summary>
+
+**Short answer:** Not by default. Turn on **Count orders before payment is captured** in the campaign's payout settings to count them.
+
+**Details:**
+
+By default, an order counts once it's paid. If you take orders now and capture payment later, check **Count orders before payment is captured** under **Campaign Payout** in the campaign editor. Pending, authorized and partially paid orders then count toward sales, payout and the progress bar as soon as they're placed. Cancelled, voided and expired orders never count.
+
+📖 **Read:**
+- [Choose Which Sales Count Toward Your Fundraiser](/learn/choose-which-sales-count)
 
 </details>
 
@@ -422,6 +657,9 @@ When a supporter visits a participant's link, a discount code is applied that ta
 **Details:**
 
 This was previously a bug where the leaderboard would not recalculate automatically. After the fix, adding a participant to an order will update their totals. You can also use the **Recalculate Participant** option in the **More Actions** menu to fix totals that have gotten out of sync.
+
+📖 **Read:**
+- [Set Up the Participant Leaderboard](/learn/set-up-leaderboard)
 
 </details>
 
@@ -554,6 +792,20 @@ Fundlet calculates payouts on the fly based on the line items in the campaign. Y
 </details>
 
 <details class="faq-item">
+<summary>Can a bundle or case count as more than one item?</summary>
+
+**Short answer:** Yes. Set the **Fundlet Units** metafield on the product or variant, for example `6` for a 6-pack.
+
+**Details:**
+
+Fundlet multiplies the quantity sold by the product's units everywhere it counts items: campaign and participant totals, the unit progress bar, the leaderboard and per-item payouts. A 6-pack on a $2-per-item payout pays $12. A value on a variant overrides the product's value, and blank counts as 1. Percent-of-sales payouts aren't affected.
+
+📖 **Read:**
+- [Count Bundles as Multiple Units](/learn/count-bundles-as-units)
+
+</details>
+
+<details class="faq-item">
 <summary>A product has over 250 variants and some options are disabled or unclickable on the fundraiser page.</summary>
 
 **Short answer:** This is a Shopify API limitation—the API used by Fundlet has a 250-variant limit.
@@ -561,6 +813,9 @@ Fundlet calculates payouts on the fly based on the line items in the campaign. Y
 **Details:**
 
 A potential workaround is to use **custom fields** for product options (such as flavors) and apply them to the product using a tag, reducing the number of variants needed.
+
+📖 **Read:**
+- [Set Up Custom Fields](/learn/setup-custom-fields)
 
 </details>
 
@@ -581,6 +836,72 @@ Fundlet focuses on **tracking, reporting, and payout calculations**, while payme
 
 </details>
 
+<details class="faq-item">
+<summary>Can a school add hundreds of students without student email addresses?</summary>
+
+**Short answer:** Yes. Upload a CSV roster with just a Name column. Email is optional.
+
+**Details:**
+
+In the campaign, open **More actions → Manage Participants** and click **More actions → Upload CSV**. Each student gets their own code and link. You can add a **Group** column for teacher or classroom.
+
+The school can also do this itself: share the campaign dashboard with a school admin, who can use **Import Participants CSV**. For 500 or more participants, turn on participant metaobjects. The self-registration form on the campaign page does require an email, so use the CSV upload instead when students don't have one.
+
+📖 **Read:**
+- [Upload Participants via CSV](/learn/upload-participant-csv)
+- [Share the Campaign Dashboard](/learn/share-campaign-dashboard)
+- [Use Participants as Metaobjects](/learn/participants-as-metaobjects)
+
+</details>
+
+<details class="faq-item">
+<summary>Can a payout exception be a percentage instead of a dollar amount?</summary>
+
+**Short answer:** Yes, when the campaign's payout type is a percent of sales. Exceptions use the same type as the campaign.
+
+**Details:**
+
+With **Percent of Total Sales with Exceptions**, each exception is a percent (for example 100% on a donation product). With an amount-per-item payout, exceptions are amounts per item. You can't mix both types in one campaign.
+
+📖 **Read:**
+- [Create Custom Payouts](/learn/create-custom-payouts)
+
+</details>
+
+<details class="faq-item">
+<summary>Can supporters donate without buying a product?</summary>
+
+**Short answer:** Yes, with a donation product. Create a product with a variant for each amount, and pay out 100% of it with a payout exception.
+
+**Details:**
+
+Supporters add a donation amount to the cart like any other item. A payout exception sends the full amount to the organization while other products keep their normal payout.
+
+📖 **Read:**
+- [Create a Donation Product](/learn/create-donation-product)
+
+</details>
+
+<details class="faq-item">
+<summary>The organizer's PIN isn't working. What should I check?</summary>
+
+**Short answer:** Make sure they enter the same email and PIN you set, wait 15 minutes if they've been locked out, and resend the dashboard link if needed.
+
+**Details:**
+
+- The dashboard login asks for both the organizer's email and their PIN.
+- After 10 wrong attempts in 15 minutes, the dashboard locks for a short time.
+- Logins last up to 12 hours, or until the browser closes, so returning organizers need to enter their PIN again.
+- A security update in October 2026 signed everyone out once, so organizers who were signed in before had to enter their PIN again.
+- Very common PINs like `1234` or `0000` can't be used.
+
+If it still doesn't work, set a new PIN with **Manage shared dashboard** and send it again.
+
+📖 **Read:**
+- [Share the Campaign Dashboard](/learn/share-campaign-dashboard)
+
+</details>
+
 ## Leaderboard and Reporting
 
 <details class="faq-item">
@@ -593,6 +914,9 @@ Fundlet focuses on **tracking, reporting, and payout calculations**, while payme
 - Sales tracked using custom fields instead of actual participants will not appear on the leaderboard
 - If you are using your own product page, you must also have the **Fundlet Product block** installed for sales to be attributed correctly
 
+📖 **Read:**
+- [Set Up the Participant Leaderboard](/learn/set-up-leaderboard)
+
 </details>
 
 <details class="faq-item">
@@ -602,7 +926,10 @@ Fundlet focuses on **tracking, reporting, and payout calculations**, while payme
 
 **Details:**
 
-There is a setting on the **Fundlet Collection block** that controls whether the leaderboard is shown on individual participant pages. Enable this setting to keep the leaderboard visible.
+Check **Show Leaderboard on Participant Page?** on the **Fundlet Collection block**. This setting controls whether the leaderboard is shown on individual participant pages. It's off by default.
+
+📖 **Read:**
+- [Set Up the Participant Leaderboard](/learn/set-up-leaderboard)
 
 </details>
 
@@ -615,19 +942,25 @@ There is a setting on the **Fundlet Collection block** that controls whether the
 
 Currently all participants appear on the scrolling leaderboard. An option to limit the display to a set number of top sellers is on the roadmap.
 
+📖 **Read:**
+- [Set Up the Participant Leaderboard](/learn/set-up-leaderboard)
+
 </details>
 
 <details class="faq-item">
 <summary>What CSV reports can I export from Fundlet?</summary>
 
-**Short answer:** Fundlet provides four CSV exports from the campaign dashboard.
+**Short answer:** Fundlet provides four reports under **More actions → Reports & Exports**, each as a CSV or PDF.
 
 **Details:**
 
 - **Orders CSV** – Full order-level detail including order number, financial and fulfillment status, participant, line items, quantities, unit prices, totals, payouts, and any custom fields.
 - **Participants CSV** – One row per participant with their name, email, campaign code, total orders, total items, total sales, payout amount, and their unique referral URL. Recalculated at export time from paid orders.
-- **Pick List CSV** – Organized by participant, this report groups all ordered items under each participant's name (with an "Unassigned" section for orders not linked to a participant). Useful for fulfillment and packing.
-- **Thank You CSV** – A deduplicated list of customer names and emails across all orders. Useful for post-campaign follow-up or thank-you messages.
+- **Pick List** – Organized by participant, this report groups all ordered items under each participant's name (with an "Unassigned" section for orders not linked to a participant). Useful for fulfillment and packing. The PDF puts each participant on their own page.
+- **Thank You List** – A deduplicated list of customer names and emails across all orders. Useful for post-campaign follow-up or thank-you messages.
+
+📖 **Read:**
+- [Export Reports and Pick Lists](/learn/export-campaign-reports)
 
 </details>
 
@@ -639,6 +972,24 @@ Currently all participants appear on the scrolling leaderboard. An option to lim
 **Details:**
 
 If a CSV export is not downloading, switching to a different browser typically resolves the issue.
+
+📖 **Read:**
+- [Export Reports and Pick Lists](/learn/export-campaign-reports)
+
+</details>
+
+<details class="faq-item">
+<summary>Can I sort orders by student or teacher for packing?</summary>
+
+**Short answer:** Yes. Download the Pick List, which groups orders by participant. Use participant groups for teachers or classrooms.
+
+**Details:**
+
+The Pick List lists each participant's orders together, and its PDF puts each participant on their own page for packing. If you assign participants to groups, such as a teacher's name, you can see sales by group with **Sales by Group** under **More actions** on the **Manage Participants** page.
+
+📖 **Read:**
+- [Export Reports and Pick Lists](/learn/export-campaign-reports)
+- [Group Participants](/learn/group-participants)
 
 </details>
 
@@ -654,6 +1005,25 @@ If a CSV export is not downloading, switching to a different browser typically r
 In campaign settings you can define **Custom Field 1** and **Custom Field 2** keys. These map to line item properties or cart attributes on the order, and are pulled through into all CSV exports (Orders CSV and Pick List CSV) as dedicated columns.
 
 This is useful for tracking things like team names, event codes, or any other custom data you collect at checkout.
+
+Each field can be asked on every product or once in the Fundlet cart for the whole order, and can be made required.
+
+📖 **Read:**
+- [Set Up Custom Fields](/learn/setup-custom-fields)
+
+</details>
+
+<details class="faq-item">
+<summary>Can I create or manage fundraisers with Shopify Sidekick?</summary>
+
+**Short answer:** Yes. Ask Sidekick in your Shopify admin to check on your fundraisers, start a new one, or change an existing one.
+
+**Details:**
+
+Sidekick can list your fundraisers with their orders and sales, and give you a summary of a single campaign. When you ask it to create or edit a fundraiser, it opens the Fundlet campaign editor with the details filled in. Nothing is saved until you review the form and click **Save**.
+
+📖 **Read:**
+- [Create and Manage Fundraisers with Shopify Sidekick](/learn/sidekick-fundraisers)
 
 </details>
 
@@ -697,30 +1067,33 @@ Fundlet does not currently support round-up donations or a minimum donation amou
 <details class="faq-item">
 <summary>Can I hide the Fundlet tracking code that shows up as a "discount" at checkout?</summary>
 
-**Short answer:** Yes—switch to Cart Attributes tracking to remove the visible discount code from checkout.
+**Short answer:** Yes, on Pro plans. Uncheck **Use discount codes for tracking** in **Settings**.
 
 **Details:**
 
-By default, Fundlet applies a discount code (e.g., `FUNDLET_ABCD1234`) that appears as a line item at checkout. If you don't want this visible to customers:
+By default, Fundlet applies a 0%-off discount code (e.g., `FUNDLET_ABCD1234`) that appears at checkout. On Pro plans, you can turn it off in the **Advanced** section of **Settings**. Fundlet then tracks orders with order tags and metafields instead, with the same reporting. The option is available once app setup has created the order metafields.
 
-- Disable the discount code option in your campaign settings
-- Enable **Cart Attributes** tracking instead
-
-Cart attributes tag the order session invisibly without displaying anything at checkout, while still fully attributing orders to the correct campaign and participant.
+📖 **Read:**
+- [White Label Your Fundraisers](/learn/whitelabel-fundraisers)
 
 </details>
 
 <details class="faq-item">
 <summary>What emails does Fundlet send automatically?</summary>
 
-**Short answer:** Fundlet sends two automatic emails: one when a campaign is activated, and one when a participant registers.
+**Short answer:** Fundlet sends an email when an organizer signs up a campaign, a welcome email when a participant registers, and an optional email to the organizer when you activate a campaign.
 
 **Details:**
 
-- **Campaign created email** – Sent to the campaign contact email when a campaign is first activated. Includes the campaign name and shop details.
-- **New participant email** – Sent to the participant immediately after they register (via the self-onboarding form or when added manually by an admin). Includes their unique referral link.
+- **Campaign Created** – Sent to the organizer when they sign up a campaign using the campaign onboard form.
+- **Participant Created** – Sent to the participant immediately after they register from the campaign page, or when an admin adds them with **Send welcome email** checked. Includes their unique referral link.
+- **Campaign Activated** – Optional. Sent to the organizer when you activate a campaign and check **Email the campaign organizer**.
 
-Both email templates are fully customizable in **Settings**. You can edit the subject line and the full HTML body, and use placeholders like `{campaign_name}`, `{link}`, and `{shop_name}` to personalize the content. Email notifications can also be disabled globally in Settings if you prefer to handle communications yourself.
+All three templates are fully customizable in **Settings**. You can edit the subject line and the full HTML body, and use placeholders like `{campaign_name}`, `{link}`, and `{shop_name}` to personalize the content. Email notifications can also be disabled globally in Settings if you prefer to handle communications yourself.
+
+📖 **Read:**
+- [Customize the Emails Fundlet Sends](/learn/customize-fundlet-emails)
+- [Set Up Automated Emails](/learn/automated-emails)
 
 </details>
 
@@ -734,6 +1107,9 @@ Both email templates are fully customizable in **Settings**. You can edit the su
 - Confirm that **Send Notifications** is enabled in **Settings**
 - Check that your campaign has a **Contact Email** configured—this is where campaign-level notifications are sent
 - If emails were previously routing to your store's default email instead of your contact email, this was a known bug that has since been fixed
+
+📖 **Read:**
+- [Customize the Emails Fundlet Sends](/learn/customize-fundlet-emails)
 
 </details>
 
@@ -752,15 +1128,36 @@ For a re-engagement campaign — a new season, a repeat annual drive — the cle
 📺 **Watch:**
 - [Duplicate a Campaign](https://www.youtube.com/watch?v=FtKWeqEfT3Y)
 
+📖 **Read:**
+- [Export Reports and Pick Lists](/learn/export-campaign-reports) (the Thank You List has past buyers' emails)
+
 </details>
 
 <details class="faq-item">
 <summary>How can I make sure I am receiving email replies from participants?</summary>
 
-**Short answer:** Fundlet supports a Reply-to header, which routes replies to automated campaign emails to your specified contact email address.
+**Short answer:** Replies to Fundlet emails go to the **Contact Email** in the **Branding** section of **Settings**.
 
 **Details:**
 
-When a participant replies to an automated campaign email, the Reply-to header directs that message to the contact email you configured rather than to an unmonitored address. Confirm your campaign has a **Contact Email** set so replies have somewhere to land.
+When a participant replies to a Fundlet email, the Reply-to header directs that message to your shop's contact email rather than to an unmonitored address. Confirm **Contact Email** is set in **Settings → Branding** so replies have somewhere to land.
+
+📖 **Read:**
+- [Customize the Emails Fundlet Sends](/learn/customize-fundlet-emails)
+
+</details>
+
+<details class="faq-item">
+<summary>Can I attach files, like flyers or marketing materials, to Fundlet emails?</summary>
+
+**Short answer:** Not as attachments, but you can link to them.
+
+**Details:**
+
+Upload the file in Shopify under **Content → Files**, copy its link, and add it to your email body as a link. Emails support HTML, so you can also show an image with an `<img>` tag.
+
+📖 **Read:**
+- [Customize the Emails Fundlet Sends](/learn/customize-fundlet-emails)
+- [Set Up Automated Emails](/learn/automated-emails)
 
 </details>

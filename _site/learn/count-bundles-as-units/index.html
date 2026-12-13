@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fundlet — How to Count Bundles as Multiple Units in Your Shopify Fundraiser</title>
+<meta name="description" content="Use the Fundlet Units metafield so a 6-pack or case counts as 6 or 12 items toward your unit goal, leaderboard, and per-item payout instead of 1." />
+<link rel="canonical" href="https://www.fundlet.app/learn/count-bundles-as-units/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Fundlet" />
+<meta property="og:title" content="Fundlet — How to Count Bundles as Multiple Units in Your Shopify Fundraiser" />
+<meta property="og:description" content="Use the Fundlet Units metafield so a 6-pack or case counts as 6 or 12 items toward your unit goal, leaderboard, and per-item payout instead of 1." />
+<meta property="og:url" content="https://www.fundlet.app/learn/count-bundles-as-units/" />
+<meta property="og:image" content="https://www.fundlet.app/resources/img/tracking-dashboard.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Fundlet — How to Count Bundles as Multiple Units in Your Shopify Fundraiser" />
+<meta name="twitter:description" content="Use the Fundlet Units metafield so a 6-pack or case counts as 6 or 12 items toward your unit goal, leaderboard, and per-item payout instead of 1." />
+<meta name="twitter:image" content="https://www.fundlet.app/resources/img/tracking-dashboard.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="icon" href="/resources/img/favicon.png" />
+<link rel="stylesheet" href="/resources/css/reset.css" />
+<link rel="stylesheet" href="/resources/css/brand.css" />
+<link rel="stylesheet" href="/resources/css/site.css" />
+<link rel="stylesheet" href="/resources/css/page.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.fundlet.app/#organization",
+      "name": "Fundlet",
+      "url": "https://www.fundlet.app",
+      "logo": "https://www.fundlet.app/resources/img/fundlet-logo-color.png",
+      "description": "Fundlet is an app for Shopify and Square that lets merchants run branded fundraisers for schools, sports teams, and churches directly from their own store. Organizations sell the merchant's products to their community, every sale is tracked to a participant automatically, and payouts are calculated for you.",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Next Half",
+        "url": "https://nexthalf.app/"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.fundlet.app/#website",
+      "name": "Fundlet",
+      "url": "https://www.fundlet.app",
+      "publisher": {
+        "@id": "https://www.fundlet.app/#organization"
+      }
+    },
+    {
+      "@id": "https://www.fundlet.app/learn/count-bundles-as-units/#tutorial",
+      "name": "How to Count Bundles as Multiple Units in Your Shopify Fundraiser",
+      "description": "Use the Fundlet Units metafield so a 6-pack or case counts as 6 or 12 items toward your unit goal, leaderboard, and per-item payout instead of 1.",
+      "url": "https://www.fundlet.app/learn/count-bundles-as-units/",
+      "datePublished": "2026-12-13T19:16:25.801Z",
+      "dateModified": "2026-12-13T19:16:25.801Z",
+      "publisher": {
+        "@id": "https://www.fundlet.app/#organization"
+      },
+      "about": {
+        "@id": "https://www.fundlet.app/#app"
+      },
+      "@type": "HowTo",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Set Units on a Product",
+          "text": "Use this when every variant of the product is the same bundle size. In Shopify, go to Products and open the bundle product. Scroll to the Metafields section. Find Fundlet Units and enter a whole number, such as 6 . Click Save ."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Set Units on a Variant",
+          "text": "Use this when variants are different sizes, for example a single bag, a 6-pack and a 12-pack of the same product. Open the product and click the variant, such as 6-pack . Scroll to the variant's Metafields section. Enter the number of units in Fundlet Units , such as 6 . Click Save , then repeat for the other variants. A value on a variant overrides the product's value. Leave single-item variants blank, since blank counts as 1."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Track Progress in Units (Optional)",
+          "text": "To show unit totals on the progress bar: In the Fundlet app, open the campaign and click More actions → Edit Campaign . In the Progress section, set Measure progress by to Units sold . Enter a Unit Goal , such as 500 . Enter a Unit Label , such as bags . The storefront shows it as \"120 bags\". Click Save . See Choose What Your Progress Bar Tracks for more on progress settings."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Test It",
+          "text": "Place a test order for one bundle from the campaign page. Open the campaign dashboard in Fundlet. The order's items should show the multiplier, for example (1×6) 6 . Check that the item total, progress bar and participant's total went up by the full unit count. Notes Units must be a whole number of 1 or more. Blank, zero or invalid values count as 1. Changing a product's units also changes how past orders of that product are counted, the next time Fundlet recalculates totals. Set units before the fundraiser starts if you can. If you use a per-item payout, double-check your payout amount. It's…"
+        }
+      ],
+      "totalTime": "PT10M"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.fundlet.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Learn",
+          "item": "https://www.fundlet.app/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Count Bundles as Multiple Units in Your Shopify Fundraiser",
+          "item": "https://www.fundlet.app/learn/count-bundles-as-units/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/">
+      <img class="mark" src="/resources/img/fundlet-logo.svg" alt="Fundlet logo" />
+      Fundlet
+    </a>
+    <nav class="nav-links">
+      <a href="/#how">How it works</a>
+      <a href="/#features">Features</a>
+      <a href="/#reviews">Reviews</a>
+      <a href="/faq">FAQ</a>
+      <a href="/learn">Learn</a>
+      <a href="/pricing">Pricing</a>
+    </nav>
+    <div class="nav-right">
+      <div class="add-dropdown" id="add-dropdown">
+        <button type="button" class="btn btn-primary add-trigger" id="add-trigger" aria-haspopup="true" aria-expanded="false">
+          Add to your store
+          <svg class="chev" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="1 1 5 5 9 1"></polyline>
+          </svg>
+        </button>
+        <div class="add-menu" role="menu" aria-labelledby="add-trigger">
+          <a class="add-menu-item" role="menuitem" href="https://apps.shopify.com/fundlet">
+            <svg class="sh-mark" viewBox="0 0 109.5 124.5" fill="currentColor" aria-hidden="true">
+              <path d="M74.7,14.8c0,0-1.4,0.4-3.7,1.1c-0.4-1.3-1-2.8-1.8-4.4c-2.6-5-6.5-7.7-11.1-7.7c-0.3,0-0.6,0-1,0.1c-0.1-0.2-0.3-0.3-0.4-0.5c-2-2.2-4.6-3.2-7.7-3.1c-6,0.2-12,4.5-16.8,12.2c-3.4,5.4-6,12.2-6.7,17.5c-6.9,2.1-11.7,3.6-11.8,3.7c-3.5,1.1-3.6,1.2-4,4.5C9.1,40.7,0,111.2,0,111.2l75.6,13.1V14.6C75.2,14.7,74.9,14.7,74.7,14.8z M57.2,20.2c-4,1.2-8.4,2.6-12.7,3.9c1.2-4.7,3.6-9.4,6.4-12.5c1.1-1.1,2.6-2.4,4.3-3.2C56.9,12,57.3,16.9,57.2,20.2z M49.1,4.3c1.4,0,2.6,0.3,3.6,0.9c-1.6,0.8-3.2,2.1-4.7,3.6c-3.8,4.1-6.7,10.5-7.9,16.6c-3.6,1.1-7.2,2.2-10.5,3.2C31.7,19.1,39.8,4.6,49.1,4.3z M37.4,59.3c0.4,6.4,17.3,7.8,18.3,22.9c0.7,11.9-6.3,20-16.4,20.6c-12.2,0.8-18.9-6.4-18.9-6.4l2.6-11c0,0,6.7,5.1,12.1,4.7c3.5-0.2,4.8-3.1,4.7-5.1c-0.5-8.4-14.3-7.9-15.2-21.7C23.8,51.8,31.4,40.1,48.2,39c6.5-0.4,9.8,1.2,9.8,1.2l-3.8,14.4c0,0-4.3-2-9.4-1.6C37.4,53.5,37.3,58.2,37.4,59.3z M61.2,19c0-3-0.4-7.3-1.8-10.9c4.6,0.9,6.8,6,7.8,9.1C65.4,17.7,63.4,18.3,61.2,19z"/>
+              <path d="M78.1,123.9l31.4-7.8c0,0-13.5-91.3-13.6-91.9c-0.1-0.6-0.6-1-1.1-1c-0.5,0-9.3-0.2-9.3-0.2s-5.4-5.2-7.4-7.2V123.9z"/>
+            </svg>
+            <span>Add to Shopify Store</span>
+          </a>
+          <a class="add-menu-item" role="menuitem" href="https://raise.fundlet.app" data-square-info>
+            <img class="sq-mark" src="/resources/img/square-logo-black.svg" alt="" />
+            <span>Add to Square Store</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <button id="toggle-mobile-menu" aria-label="Open menu">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="0" y1="1" x2="20" y2="1"/>
+        <line x1="0" y1="7" x2="20" y2="7"/>
+        <line x1="0" y1="13" x2="20" y2="13"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<div id="mobile-menu">
+  <a href="/">Home</a>
+  <a href="/#how">How it works</a>
+  <a href="/#features">Features</a>
+  <a href="/#reviews">Reviews</a>
+  <a href="/faq">FAQ</a>
+  <a href="/learn">Learn</a>
+  <a href="/pricing">Pricing</a>
+  <a class="mobile-cta" href="https://apps.shopify.com/fundlet">Add to Shopify Store</a>
+  <a class="mobile-cta" href="https://raise.fundlet.app" data-square-info>Add to Square Store</a>
+</div>
+
+<script>
+  (function(){
+    var btn = document.getElementById('toggle-mobile-menu');
+    var menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', function(){ menu.classList.toggle('active'); });
+    document.addEventListener('click', function(e){
+      if(!btn.contains(e.target) && !menu.contains(e.target)) menu.classList.remove('active');
+    });
+
+    var add = document.getElementById('add-dropdown');
+    var addBtn = document.getElementById('add-trigger');
+    if(add && addBtn){
+      addBtn.addEventListener('click', function(e){
+        e.stopPropagation();
+        var open = add.classList.toggle('open');
+        addBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      document.addEventListener('click', function(e){
+        if(!add.contains(e.target)){
+          add.classList.remove('open');
+          addBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+      document.addEventListener('keydown', function(e){
+        if(e.key === 'Escape' && add.classList.contains('open')){
+          add.classList.remove('open');
+          addBtn.setAttribute('aria-expanded', 'false');
+          addBtn.focus();
+        }
+      });
+    }
+  })();
+</script>
+
+
+<section class="page-intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Fundlet</span>
+      <h1>How to Count Bundles as Multiple Units in Your Shopify Fundraiser</h1>
+      <p class="lede">Use the Fundlet Units metafield so a 6-pack or case counts as 6 or 12 items toward your unit goal, leaderboard, and per-item payout instead of 1.</p>
+    </div>
+  </div>
+</section>
+
+<div class="page-container">
+  <div class="page-content">
+    <h2>Overview</h2>
+<p>By default, Fundlet counts every item sold as one unit. That's a problem when you sell bundles. If a supporter buys a &quot;6 Flavor&quot; pack of popcorn, the fundraiser only gets credit for 1 item, even though the organization sold 6 bags.</p>
+<p>The <strong>Fundlet Units</strong> metafield fixes this. Set it on a product or variant to say how many units one of that item counts as. A 6-pack set to <code>6</code> counts as 6 units every time it sells.</p>
+<p>The multiplier applies everywhere Fundlet counts items:</p>
+<ul>
+<li>Item totals for the campaign and each participant</li>
+<li>The progress bar and goal, when the campaign measures <strong>Units sold</strong></li>
+<li>The leaderboard and milestones, when tracking units</li>
+<li><strong>Per-item payouts:</strong> with a $2-per-item payout, one 6-pack pays $12</li>
+<li>Orders, reports and exports, which show the math, for example <code>(1×6) 6</code></li>
+</ul>
+<p>Prices and percent-of-sales payouts aren't affected. They're based on what the supporter paid, not the unit count.</p>
+<hr>
+<h2>Before You Start</h2>
+<ul>
+<li>Fundlet creates the <strong>Fundlet Units</strong> metafield in your store automatically. If you don't see it, open the Fundlet app once so setup can finish.</li>
+<li>Decide how many units each bundle should count as, for example <code>6</code> for a 6-pack or <code>12</code> for a case.</li>
+</ul>
+<hr>
+<h2>Step 1: Set Units on a Product</h2>
+<p>Use this when every variant of the product is the same bundle size.</p>
+<ol>
+<li>In Shopify, go to <strong>Products</strong> and open the bundle product.</li>
+<li>Scroll to the <strong>Metafields</strong> section.</li>
+<li>Find <strong>Fundlet Units</strong> and enter a whole number, such as <code>6</code>.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<hr>
+<h2>Step 2: Set Units on a Variant</h2>
+<p>Use this when variants are different sizes, for example a single bag, a 6-pack and a 12-pack of the same product.</p>
+<ol>
+<li>Open the product and click the variant, such as <strong>6-pack</strong>.</li>
+<li>Scroll to the variant's <strong>Metafields</strong> section.</li>
+<li>Enter the number of units in <strong>Fundlet Units</strong>, such as <code>6</code>.</li>
+<li>Click <strong>Save</strong>, then repeat for the other variants.</li>
+</ol>
+<p>A value on a variant overrides the product's value. Leave single-item variants blank, since blank counts as 1.</p>
+<hr>
+<h2>Step 3: Track Progress in Units (Optional)</h2>
+<p>To show unit totals on the progress bar:</p>
+<ol>
+<li>In the Fundlet app, open the campaign and click <strong>More actions → Edit Campaign</strong>.</li>
+<li>In the <strong>Progress</strong> section, set <strong>Measure progress by</strong> to <strong>Units sold</strong>.</li>
+<li>Enter a <strong>Unit Goal</strong>, such as <code>500</code>.</li>
+<li>Enter a <strong>Unit Label</strong>, such as <code>bags</code>. The storefront shows it as &quot;120 bags&quot;.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>See <a href="/learn/progress-tracking">Choose What Your Progress Bar Tracks</a> for more on progress settings.</p>
+<hr>
+<h2>Step 4: Test It</h2>
+<ol>
+<li>Place a test order for one bundle from the campaign page.</li>
+<li>Open the campaign dashboard in Fundlet. The order's items should show the multiplier, for example <code>(1×6) 6</code>.</li>
+<li>Check that the item total, progress bar and participant's total went up by the full unit count.</li>
+</ol>
+<hr>
+<h2>Notes</h2>
+<ul>
+<li>Units must be a whole number of 1 or more. Blank, zero or invalid values count as 1.</li>
+<li>Changing a product's units also changes how past orders of that product are counted, the next time Fundlet recalculates totals. Set units before the fundraiser starts if you can.</li>
+<li>If you use a per-item payout, double-check your payout amount. It's paid per unit, not per bundle. <a href="/learn/create-custom-payouts">Payout exceptions</a> are paid per unit too.</li>
+<li>To set units on many products at once, use Shopify's bulk editor and add the <strong>Fundlet Units</strong> column.</li>
+<li>If you'd like help setting this up, <a href="/contact">contact us</a> and we'll walk you through it.</li>
+</ul>
+
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/">
+          <img class="mark" src="/resources/img/fundlet-mark.png" alt="Fundlet" />
+          Fundlet
+        </a>
+        <p>Beautiful branded fundraisers for Shopify and Square stores. Built and supported by <a href="https://nexthalf.app/">Next Half</a>.</p>
+        <div class="foot-badges">
+          <span class="bfs">Built for Shopify</span>
+          <span class="bfs bfs-sq">Available on Square</span>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Product</h5>
+        <a href="/#features">Features</a>
+        <a href="/#how">How it works</a>
+        <a href="/#reviews">Reviews</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/compare">Compare options</a>
+        <a href="/discover">Discover for your shop</a>
+        <a href="/discover-organizations">Discover for your organization</a>
+        <a href="https://apps.shopify.com/fundlet">Shopify App Store</a>
+        <a href="https://raise.fundlet.app" data-square-info>Square App</a>
+      </div>
+      <div class="foot-col">
+        <h5>Learn</h5>
+        <a href="/learn">Tutorials</a>
+        <a href="/faq">FAQ</a>
+        <a href="/launch">Launch Checkpoints</a>
+        <a href="/roadmap">Roadmap</a>
+        <a href="/shopify-fundraising">Shopify Fundraising</a>
+        <a href="/square-fundraising">Square Fundraising</a>
+      </div>
+      <div class="foot-col">
+        <h5>Company</h5>
+        <a href="/contact">Free consultation</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/refund-policy">Refund Policy</a>
+        <a href="https://nexthalf.app/">Next Half</a>
+        <a href="/shopify">Shopify Support</a>
+        <a href="/square">Square Support</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Next Half · All rights reserved</span>
+      <span>Made in the USA</span>
+    </div>
+  </div>
+</footer>
+
+<dialog id="square-info-dialog" class="square-info-dialog" aria-labelledby="square-info-title">
+  <div class="square-info-inner">
+    <button type="button" class="square-info-close" aria-label="Close" id="square-info-close">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M2 2 L12 12 M12 2 L2 12"/>
+      </svg>
+    </button>
+    <div class="square-info-mark">
+      <img src="/resources/img/square-logo-black.svg" alt="Square" />
+    </div>
+    <h2 id="square-info-title">You'll connect your Square account next</h2>
+    <p>Fundlet uses Square's secure sign-in to link your store. You'll be asked to log in to Square and approve access — it only takes a moment.</p>
+    <a class="btn btn-primary square-info-cta" href="https://raise.fundlet.app">Continue to Square</a>
+    <button type="button" class="square-info-cancel" id="square-info-cancel">Cancel</button>
+  </div>
+</dialog>
+
+<script>
+  (function(){
+    var dialog = document.getElementById('square-info-dialog');
+    if(!dialog || typeof dialog.showModal !== 'function') return;
+    document.addEventListener('click', function(e){
+      var trigger = e.target.closest('[data-square-info]');
+      if(trigger){
+        e.preventDefault();
+        var ad = document.getElementById('add-dropdown');
+        if(ad){ ad.classList.remove('open'); var t = document.getElementById('add-trigger'); if(t) t.setAttribute('aria-expanded','false'); }
+        var mm = document.getElementById('mobile-menu');
+        if(mm) mm.classList.remove('active');
+        var pp = document.getElementById('platform-picker');
+        if(pp && pp.open) pp.close();
+        dialog.showModal();
+      }
+    });
+    document.getElementById('square-info-close').addEventListener('click', function(){ dialog.close(); });
+    document.getElementById('square-info-cancel').addEventListener('click', function(){ dialog.close(); });
+    dialog.addEventListener('click', function(e){ if(e.target === dialog) dialog.close(); });
+  })();
+</script>
+
+
+</body>
+</html>

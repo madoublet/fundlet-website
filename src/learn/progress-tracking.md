@@ -2,6 +2,7 @@
 layout: page.njk
 title: How to Choose What Your Progress Bar Tracks
 description: Track your fundraiser's progress by payout, total revenue, or units sold — and have it update everywhere from the app to the storefront leaderboard.
+dateModified: 2026-12-13
 ---
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/i8deKtL3TJ4" frameborder="0" allowfullscreen></iframe>
@@ -29,7 +30,7 @@ Choose one of three options:
 
 - **Payout to the organization** — the original behavior, tracking how much the fundraiser will pay out.
 - **Total revenue** — tracks total sales against your goal.
-- **Units** — tracks the number of items sold, which works well when your fundraiser has an "amount sold" goal rather than a dollar goal.
+- **Units** — tracks the number of items sold, which works well when your fundraiser has an "amount sold" goal rather than a dollar goal. Selling bundles? Make a 6-pack count as 6 units with [the Fundlet Units metafield](/learn/count-bundles-as-units).
 
 Set your goal for the metric you picked (for example, 50 units) and hit **Save**.
 

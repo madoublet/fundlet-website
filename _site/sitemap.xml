@@ -93,10 +93,6 @@
     <lastmod>2026-05-11T12:46:00.000Z</lastmod>
   </url>
   <url>
-    <loc>https://www.fundlet.app/learn/setup-custom-fields/</loc>
-    <lastmod>2026-05-11T12:46:00.000Z</lastmod>
-  </url>
-  <url>
     <loc>https://www.fundlet.app/learn/display-countdown/</loc>
     <lastmod>2026-05-11T12:46:00.000Z</lastmod>
   </url>
@@ -114,7 +110,7 @@
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/share-campaign-dashboard/</loc>
-    <lastmod>2026-05-11T12:46:00.000Z</lastmod>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/fundraiser-on-collection-page/</loc>
@@ -130,7 +126,7 @@
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/add-existing-order-to-campaign/</loc>
-    <lastmod>2026-05-11T12:46:00.000Z</lastmod>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/unlisted-shopify-products/</loc>
@@ -146,7 +142,7 @@
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/upload-participant-csv/</loc>
-    <lastmod>2026-05-11T12:46:00.000Z</lastmod>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/group-participants/</loc>
@@ -226,7 +222,7 @@
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/progress-tracking/</loc>
-    <lastmod>2026-10-05T02:01:42.000Z</lastmod>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/square/</loc>
@@ -342,14 +338,70 @@
   </url>
   <url>
     <loc>https://www.fundlet.app/faq/</loc>
-    <lastmod>2026-10-23T22:13:15.000Z</lastmod>
+    <lastmod>2026-12-13T19:02:42.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/fundraiser-share-image/</loc>
-    <lastmod>2026-12-13T18:57:15.628Z</lastmod>
+    <lastmod>2026-12-13T19:02:42.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/shopify/</loc>
-    <lastmod>2026-06-27T15:35:32.000Z</lastmod>
+    <lastmod>2026-12-13T19:02:42.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/change-or-remove-campaign-orders/</loc>
+    <lastmod>2026-12-13T19:07:59.290Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/choose-which-sales-count/</loc>
+    <lastmod>2026-12-13T19:07:59.318Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/sidekick-fundraisers/</loc>
+    <lastmod>2026-12-13T19:08:18.872Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/setup-custom-fields/</loc>
+    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/export-campaign-reports/</loc>
+    <lastmod>2026-12-13T19:13:28.008Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/set-up-leaderboard/</loc>
+    <lastmod>2026-12-13T19:13:28.028Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/automatic-discounts/</loc>
+    <lastmod>2026-12-13T19:13:52.580Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/hide-store-header-footer/</loc>
+    <lastmod>2026-12-13T19:13:52.609Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/troubleshoot-campaign-page/</loc>
+    <lastmod>2026-12-13T19:14:27.493Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/customize-fundlet-emails/</loc>
+    <lastmod>2026-12-13T19:14:27.563Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/count-bundles-as-units/</loc>
+    <lastmod>2026-12-13T19:16:25.801Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/schedule-fundraiser-launch/</loc>
+    <lastmod>2026-12-13T19:20:49.233Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/return-to-campaign/</loc>
+    <lastmod>2026-12-13T19:20:49.264Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fundlet.app/learn/stop-spam-signups/</loc>
+    <lastmod>2026-12-13T19:20:49.284Z</lastmod>
   </url>
 </urlset>

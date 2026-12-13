@@ -58,8 +58,8 @@
       "name": "How to Set Up Custom Fields in Fundlet",
       "description": "Collect additional information alongside purchases — like team names, engravings, or locations — using custom fields on your campaign.",
       "url": "https://www.fundlet.app/learn/setup-custom-fields/",
-      "datePublished": "2026-05-11T12:25:33.603Z",
-      "dateModified": "2026-05-11T12:46:00.000Z",
+      "datePublished": "2026-12-13T19:08:34.070Z",
+      "dateModified": "2026-12-13T00:00:00.000Z",
       "publisher": {
         "@id": "https://www.fundlet.app/#organization"
       },
@@ -78,19 +78,31 @@
           "@type": "HowToStep",
           "position": 2,
           "name": "Add Your Fields",
-          "text": "For each field, enter a label. You have two options for the field type: Open text — leave the options blank and the customer can type anything (e.g. \"Team Name\"). Dropdown — enter a list of options, one per line, and the customer selects from them (e.g. \"St. Louis\", \"New York\", \"San Diego\"). Add a blank entry at the top of the list to make the first option an empty default."
+          "text": "For each field, fill in Field 1 Label (or Field 2 Label ). Then choose the field type with Field 1 Values (optional) : Open text: leave the values blank and the supporter can type anything (e.g. \"Team Name\"). Dropdown: enter a comma-separated list, and the supporter picks one (e.g. St. Louis, New York, San Diego ). To show a field only on some products, enter a Shopify product tag in Field 1 Product Tag (optional) . Leave it blank to show the field on every product."
         },
         {
           "@type": "HowToStep",
           "position": 3,
-          "name": "Choose Whether to Remember Values Across Products",
-          "text": "There's a Remember values and prefill across products option. Check this if the same answer applies to multiple products in one shopping session — for example, a team name that shouldn't have to be re-entered for every item added to cart. Leave it unchecked if the field is specific to each product — for example, an engraving that will be different per item."
+          "name": "Choose Where the Field Is Asked",
+          "text": "Use Field 1 Applies To to decide when supporters answer: Product level: the field appears in the product popup, and supporters answer it for each item they add. Use this for answers that differ per item, like an engraving or a size. Cart level (Fundlet cart only): the field is asked once in the Fundlet cart on the campaign page, and the answer is applied to every item in the cart. Use this for answers that are the same for the whole order, like a team name or a pickup location. A cart-level field ignores the product tag, since it's asked once for the whole cart. It only appears in the Fundlet…"
         },
         {
           "@type": "HowToStep",
           "position": 4,
+          "name": "Make a Field Required",
+          "text": "Check Field 1 is required if supporters must answer before buying. Product level: the supporter can't add the item to the cart until the field is filled in. Cart level: the supporter can't continue to checkout from the Fundlet cart until the field is filled in. Required fields are marked with an asterisk. Dropdowns that are required start blank, so supporters have to make a choice."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Choose Whether to Remember Values Across Products",
+          "text": "There's a Remember values and pre-fill across products option. Check this if the same answer applies to multiple products in one shopping session, for example a team name that shouldn't have to be re-entered for every item. Leave it unchecked if the field is specific to each product, for example an engraving that will be different per item."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
           "name": "Save and Test",
-          "text": "Hit Save , then visit your storefront and click on a product. The custom fields will appear in the product popup. After adding to cart, you'll see the custom field responses stored as attributes on the cart item alongside the campaign name."
+          "text": "Click Save . Visit the campaign page and click a product. Product-level fields appear in the product popup. Add the product to the cart and open the Fundlet cart. Cart-level fields appear there. Place a test order. The answers are saved on each line item of the order, and appear in the campaign's order list and CSV export."
         }
       ],
       "totalTime": "PT10M",
@@ -101,7 +113,7 @@
         "thumbnailUrl": "https://i.ytimg.com/vi/dKLdRiTWAqQ/maxresdefault.jpg",
         "embedUrl": "https://www.youtube.com/embed/dKLdRiTWAqQ",
         "contentUrl": "https://www.youtube.com/watch?v=dKLdRiTWAqQ",
-        "uploadDate": "2026-05-11T12:25:33.603Z"
+        "uploadDate": "2026-12-13T19:08:34.070Z"
       }
     },
     {
@@ -251,18 +263,40 @@
 <p>In the Fundlet app, go to <strong>Campaigns</strong> and open the campaign you want to edit. Scroll down to the <strong>Custom Fields</strong> section.</p>
 <hr>
 <h2>Step 2: Add Your Fields</h2>
-<p>For each field, enter a label. You have two options for the field type:</p>
+<p>For each field, fill in <strong>Field 1 Label</strong> (or <strong>Field 2 Label</strong>). Then choose the field type with <strong>Field 1 Values (optional)</strong>:</p>
 <ul>
-<li><strong>Open text</strong> — leave the options blank and the customer can type anything (e.g. &quot;Team Name&quot;).</li>
-<li><strong>Dropdown</strong> — enter a list of options, one per line, and the customer selects from them (e.g. &quot;St. Louis&quot;, &quot;New York&quot;, &quot;San Diego&quot;). Add a blank entry at the top of the list to make the first option an empty default.</li>
+<li><strong>Open text:</strong> leave the values blank and the supporter can type anything (e.g. &quot;Team Name&quot;).</li>
+<li><strong>Dropdown:</strong> enter a comma-separated list, and the supporter picks one (e.g. <code>St. Louis, New York, San Diego</code>).</li>
 </ul>
+<p>To show a field only on some products, enter a Shopify product tag in <strong>Field 1 Product Tag (optional)</strong>. Leave it blank to show the field on every product.</p>
 <hr>
-<h2>Step 3: Choose Whether to Remember Values Across Products</h2>
-<p>There's a <strong>Remember values and prefill across products</strong> option. Check this if the same answer applies to multiple products in one shopping session — for example, a team name that shouldn't have to be re-entered for every item added to cart.</p>
-<p>Leave it unchecked if the field is specific to each product — for example, an engraving that will be different per item.</p>
+<h2>Step 3: Choose Where the Field Is Asked</h2>
+<p>Use <strong>Field 1 Applies To</strong> to decide when supporters answer:</p>
+<ul>
+<li><strong>Product level:</strong> the field appears in the product popup, and supporters answer it for each item they add. Use this for answers that differ per item, like an engraving or a size.</li>
+<li><strong>Cart level (Fundlet cart only):</strong> the field is asked once in the Fundlet cart on the campaign page, and the answer is applied to every item in the cart. Use this for answers that are the same for the whole order, like a team name or a pickup location.</li>
+</ul>
+<p>A cart-level field ignores the product tag, since it's asked once for the whole cart. It only appears in the Fundlet cart, not your theme's regular cart.</p>
 <hr>
-<h2>Step 4: Save and Test</h2>
-<p>Hit <strong>Save</strong>, then visit your storefront and click on a product. The custom fields will appear in the product popup. After adding to cart, you'll see the custom field responses stored as attributes on the cart item alongside the campaign name.</p>
+<h2>Step 4: Make a Field Required</h2>
+<p>Check <strong>Field 1 is required</strong> if supporters must answer before buying.</p>
+<ul>
+<li><strong>Product level:</strong> the supporter can't add the item to the cart until the field is filled in.</li>
+<li><strong>Cart level:</strong> the supporter can't continue to checkout from the Fundlet cart until the field is filled in.</li>
+</ul>
+<p>Required fields are marked with an asterisk. Dropdowns that are required start blank, so supporters have to make a choice.</p>
+<hr>
+<h2>Step 5: Choose Whether to Remember Values Across Products</h2>
+<p>There's a <strong>Remember values and pre-fill across products</strong> option. Check this if the same answer applies to multiple products in one shopping session, for example a team name that shouldn't have to be re-entered for every item.</p>
+<p>Leave it unchecked if the field is specific to each product, for example an engraving that will be different per item.</p>
+<hr>
+<h2>Step 6: Save and Test</h2>
+<ol>
+<li>Click <strong>Save</strong>.</li>
+<li>Visit the campaign page and click a product. Product-level fields appear in the product popup.</li>
+<li>Add the product to the cart and open the Fundlet cart. Cart-level fields appear there.</li>
+<li>Place a test order. The answers are saved on each line item of the order, and appear in the campaign's order list and CSV export.</li>
+</ol>
 
   </div>
 </div>
