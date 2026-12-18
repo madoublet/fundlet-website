@@ -32,6 +32,13 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/screenshots");
   eleventyConfig.addPassthroughCopy("src/robots.txt");
 
+  // Instructions for AI agents designing Fundlet campaign pages, published as
+  // raw Markdown at /ai/*.md (the app's "Design with AI" prompt links here).
+  // Copied as-is, and ignored as templates so Eleventy doesn't also render
+  // them into HTML pages.
+  eleventyConfig.addPassthroughCopy("src/ai");
+  eleventyConfig.ignores.add("src/ai/**");
+
   eleventyConfig.addFilter("absoluteUrl", absolute);
   eleventyConfig.addFilter("plainText", toPlainText);
 
