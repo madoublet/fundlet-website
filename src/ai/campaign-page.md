@@ -92,7 +92,7 @@ Nothing else. Not:
 Wait for the runtime, then read everything from it:
 
 ```js
-Fundlet?.ready ? start(Fundlet) : window.addEventListener('fundlet:ready', () => start(window.Fundlet));
+window.Fundlet && window.Fundlet.ready ? start(window.Fundlet) : window.addEventListener('fundlet:ready', () => start(window.Fundlet));
 ```
 
 If `fundlet:ready` never fires, you're not on a campaign page: render
@@ -300,8 +300,9 @@ alone.
   - no external scripts, fonts from other sites, or frameworks;
   - CSS over JS for animation;
   - the design block under ~30 KB;
-  - images from the Shopify CDN with a width (append `&width=800` to
-    `campaign.image` and product images).
+  - images come from the Shopify CDN already sized (campaign image 1600px,
+    logo 600px, products 1000px). For a different size, change the `width=`
+    value already in the URL. Don't append a second one.
 - Scope every style under your block's root element id. No global styles.
 
 ## 8. Self-test before you hand over

@@ -33,7 +33,7 @@ Full detail: https://www.fundlet.app/pricing/
 
 - [Home](https://www.fundlet.app/): what Fundlet does and who it is for
 - [Pricing](https://www.fundlet.app/pricing/): plans and limits
-- [FAQ](https://www.fundlet.app/faq/): 72 answered questions on campaigns, participants, payouts, and billing
+- [FAQ](https://www.fundlet.app/faq/): 73 answered questions on campaigns, participants, payouts, and billing
 - [Fundlet vs. other fundraising options](https://www.fundlet.app/compare/): how Fundlet differs from fundraising companies, donation platforms, and generic Shopify apps
 - [Discover Fundlet for your Shop](https://www.fundlet.app/discover/): index of the per-industry guides below, grouped by what the shop sells
 - [Discover Fundlet for your Organization](https://www.fundlet.app/discover-organizations/): index of the organization guides below, grouped by kind of group
@@ -100,6 +100,7 @@ Full detail: https://www.fundlet.app/pricing/
 - [How to Show a "Coming Soon" Fundraiser Page Before Shopping Opens](https://www.fundlet.app/learn/schedule-fundraiser-launch/): Share your Fundlet campaign link early. Before the start date, supporters see a countdown to launch, and shopping opens automatically when the fundraiser begins.
 - [How to Help Supporters Get Back to Your Fundraiser Page](https://www.fundlet.app/learn/return-to-campaign/): Bring supporters back to the campaign page when they wander into your store, or let them shop your whole store while their purchases still count toward the fundraiser.
 - [How to Stop Spam Campaign and Participant Sign-Ups in Fundlet](https://www.fundlet.app/learn/stop-spam-signups/): Block bots from submitting fake campaigns and participants through your Fundlet forms with Cloudflare Turnstile, and clean up any fake sign-ups you already have.
+- [How to Design a Fundraiser Page with Your AI in Fundlet](https://www.fundlet.app/learn/design-with-your-ai/): Describe the look you want, paste Fundlet's prompt into Claude or ChatGPT, and get a custom campaign page template that every fundraiser can reuse.
 
 ## Industry guides
 

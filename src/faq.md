@@ -370,6 +370,20 @@ To add a short note under a single product, such as dietary information, use a s
 </details>
 
 <details class="faq-item">
+<summary>Can I use AI to design my campaign page?</summary>
+
+**Short answer:** Yes. Open **Design with Your AI** in the Fundlet app, describe the look, and paste the prompt into Claude or ChatGPT. The AI writes a page template you paste into the **Fundlet Runtime** block.
+
+**Details:**
+
+The template works for every campaign that uses it. Each one fills it in with its own title, story, colors, products and participants. Products, participant tracking and checkout keep working as they do now, and you don't need to connect your AI to your store.
+
+📖 **Read:**
+- [Design a Fundraiser Page with Your AI](/learn/design-with-your-ai)
+
+</details>
+
+<details class="faq-item">
 <summary>Will product option apps (file uploads, personalization) work in the Fundlet product popup?</summary>
 
 **Short answer:** Usually not. Apps that add fields to your theme's product page don't run inside the Fundlet popup.
