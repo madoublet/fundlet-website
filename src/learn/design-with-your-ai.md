@@ -1,11 +1,11 @@
 ---
 layout: page.njk
 dateModified: 2026-12-20
-title: How to Design a Fundraiser Page with Your AI in Fundlet
-description: Describe the look you want, paste Fundlet's prompt into Claude or ChatGPT, and save the result in Fundlet as a custom campaign page theme every fundraiser can use.
+title: How to Design a Custom Shopify Fundraiser Page with AI (No Code)
+description: Click Create theme in Fundlet, describe the look you want, and paste the prompt into Claude or ChatGPT. Save the AI's code as a theme, preview it, and assign it to any campaign.
 ---
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xs1Dw0puZ10" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zlc8ULj5Gns" frameborder="0" allowfullscreen></iframe>
 
 ---
 
@@ -13,7 +13,7 @@ description: Describe the look you want, paste Fundlet's prompt into Claude or C
 
 Fundlet's standard blocks give every campaign a clean, familiar page. Sometimes you want something with more personality: a game-day poster for a hockey team, a storybook for an animal rescue, a polished lookbook for a boutique.
 
-**Design with Your AI** lets you describe the feel you want in plain words. Fundlet turns that into a prompt for Claude or ChatGPT, and the AI writes the page for you. You paste the result into your theme once, and any campaign can use it.
+With **Create theme**, you describe the feel you want in plain words. Fundlet turns that into a prompt for Claude or ChatGPT, and the AI writes the page for you. You paste the result back into Fundlet, preview it, and assign it to any campaign. You don't write any code.
 
 - It's a **template**, not a one-off page. Each campaign fills it in with its own title, story, image, colors, products and participants.
 - Products, the product pop-up, participant tracking, discount codes and checkout keep working exactly as they do now.
@@ -33,7 +33,7 @@ This is a **Preview Feature**. Let us know how it works for you.
 
 ## Step 1: Describe the Look in Fundlet
 
-1. In the Fundlet app, click **Themes** in the left menu, then the **Design with Your AI** tab.
+1. In the Fundlet app, click **Themes** in the left menu, then click **Create theme**.
 2. In the box under **What should your campaign pages feel like?**, describe the look. For example: "loud and proud like a game-day poster, in our team colors, with the goal as a giant scoreboard."
 3. Not sure where to start? Click one of the sample cards, like **Game-day poster**, **Storybook**, **Journey map**, **Team wall**, **Lookbook** or **Bake-sale zine**, to fill in the box. Edit it however you like.
 4. Optionally, choose an **Example campaign**. It gives the AI a feel for your fundraisers. The template still works for every campaign.
@@ -42,7 +42,7 @@ This is a **Preview Feature**. Let us know how it works for you.
 
 ---
 
-## Step 2: Paste the Prompt into Your AI
+## Step 2: Build the Theme with Claude or ChatGPT
 
 1. Open Claude or ChatGPT and start a new chat.
 2. Paste the prompt and send it.
@@ -53,19 +53,26 @@ If you don't like the result, tell the AI what to change ("bigger product photos
 
 ---
 
-## Step 3: Save the Design in Fundlet
+## Step 3: Save and Preview the Theme in Fundlet
 
-1. In Fundlet, open **Themes**. The **Saved Themes** tab opens first.
-2. Under **Add a theme from your AI**, give it a name, like "Game Day", and paste the AI's code.
-3. Fundlet checks the code right away. If it says something is wrong, copy the AI's whole code block again, or tell the AI what Fundlet said.
-4. Click **Preview** to see it on a sample campaign, then click **Save**.
-5. Tick every campaign that should use the design and click **Save**.
-
-You can also pick a campaign's design on its own page, under **Design Options → Fundlet Theme**. To change the design later, click **Remix with your AI** on it in **Saved Themes**, then paste the AI's new version with **Replace code**. **Undo last change** puts the previous version back.
+1. Back in Fundlet, give your new theme a name, like "Game Day", and paste the AI's code.
+2. Fundlet checks the code right away. If it says something is wrong, copy the AI's whole code block again, or tell the AI what Fundlet said.
+3. Click **Preview** to see the rendered page on a sample campaign, then click **Save**.
 
 ---
 
-## Step 4: Add the Runtime Block to Your Theme (One Time)
+## Step 4: Assign the Theme to Campaigns
+
+You can assign a theme in two ways:
+
+- **From the theme's campaign list**: tick every campaign that should use the theme and click **Save**.
+- **From a campaign's settings**: open the campaign, choose the theme under **Design Options → Fundlet Theme**, and save.
+
+To change the design later, click **Remix with your AI** on it in **Saved Themes**, then paste the AI's new version with **Replace code**. **Undo last change** puts the previous version back. See [Remix Your Theme with AI](/learn/remix-theme-with-ai).
+
+---
+
+## Step 5: Add the Runtime Block to Your Theme (One Time)
 
 You only do this once. After that, every theme you save works on any campaign.
 
@@ -87,7 +94,7 @@ The sign-up link follows the campaign's **Show Signup Button** setting, and the 
 
 ---
 
-## Step 5: Test It
+## Step 6: Test It
 
 1. Preview a campaign that uses the design.
 2. Click a product and add it to the cart. Check that the cart shows the item.
@@ -101,7 +108,7 @@ The sign-up link follows the campaign's **Show Signup Button** setting, and the 
 - The AI only uses data Fundlet provides: the campaign's title, story, image, colors, goal and dates, its products, and its participants. It won't invent facts like statistics or deadlines, and buying always goes through Fundlet, so orders are credited to the campaign and participant.
 - Password-protected campaigns stay hidden until the supporter enters the password. See [Password-Protected Fundraisers](/learn/password-protected-fundraisers).
 - If the design shows nothing in the theme editor, a red note in the corner explains why. Usually the pasted code was cut off. Copy it again, or ask the AI to fix it.
-- If you switch to a different Shopify theme, repeat Step 4 once on the new theme. Your saved themes and campaign choices stay in Fundlet.
+- If you switch to a different Shopify theme, repeat Step 5 once on the new theme. Your saved themes and campaign choices stay in Fundlet.
 - Designs keep working after Fundlet updates. To pick up new improvements, use **Remix with your AI** on the design.
 - For other ways to give campaigns different layouts, see [Create Custom Theme Templates](/learn/create-custom-theme-templates).
 - If you'd like help setting this up, [contact us](/contact) and we'll walk you through it.

@@ -101,7 +101,8 @@ Full detail: https://www.fundlet.app/pricing/
 - [How to Help Supporters Get Back to Your Fundraiser Page](https://www.fundlet.app/learn/return-to-campaign/): Bring supporters back to the campaign page when they wander into your store, or let them shop your whole store while their purchases still count toward the fundraiser.
 - [How to Stop Spam Campaign and Participant Sign-Ups in Fundlet](https://www.fundlet.app/learn/stop-spam-signups/): Block bots from submitting fake campaigns and participants through your Fundlet forms with Cloudflare Turnstile, and clean up any fake sign-ups you already have.
 - [How to Use Ready-Made Themes for Your Shopify Fundraiser Pages](https://www.fundlet.app/learn/campaign-page-themes/): Pick from 60+ ready-made campaign page themes in Fundlet, choose the campaigns that use them, and give every fundraiser a unique look. No code to paste. Or remix a theme with your own AI.
-- [How to Design a Fundraiser Page with Your AI in Fundlet](https://www.fundlet.app/learn/design-with-your-ai/): Describe the look you want, paste Fundlet's prompt into Claude or ChatGPT, and save the result in Fundlet as a custom campaign page theme every fundraiser can use.
+- [How to Remix Your Fundraiser Theme with AI in Fundlet](https://www.fundlet.app/learn/remix-theme-with-ai/): Start from a ready-made or saved Fundlet theme, copy it with Remix with your AI, ask Claude or ChatGPT for changes, and paste the result back. No code to write, and tracking and checkout keep working.
+- [How to Design a Custom Shopify Fundraiser Page with AI (No Code)](https://www.fundlet.app/learn/design-with-your-ai/): Click Create theme in Fundlet, describe the look you want, and paste the prompt into Claude or ChatGPT. Save the AI's code as a theme, preview it, and assign it to any campaign.
 
 ## Industry guides
 

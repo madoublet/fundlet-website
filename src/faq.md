@@ -372,7 +372,7 @@ To add a short note under a single product, such as dietary information, use a s
 <details class="faq-item">
 <summary>Can I use AI to design my campaign page?</summary>
 
-**Short answer:** Yes. In the Fundlet app, open **Themes → Design with Your AI**, describe the look, and paste the prompt into Claude or ChatGPT. Paste the AI's code back into **Saved Themes**, and choose the campaigns that use it.
+**Short answer:** Yes. In the Fundlet app, open **Themes**, click **Create theme**, describe the look, and paste the prompt into Claude or ChatGPT. Paste the AI's code back into Fundlet as a new theme, preview it, and assign it to your campaigns.
 
 **Details:**
 
@@ -394,6 +394,7 @@ There are themes for schools and clubs, youth sports, holidays and seasons, and 
 
 📖 **Read:**
 - [Use Ready-Made Themes for Your Fundraiser Pages](/learn/campaign-page-themes)
+- [Remix Your Theme with AI](/learn/remix-theme-with-ai)
 
 </details>
 
