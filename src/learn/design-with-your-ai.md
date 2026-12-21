@@ -1,7 +1,8 @@
 ---
 layout: page.njk
+dateModified: 2026-12-20
 title: How to Design a Fundraiser Page with Your AI in Fundlet
-description: Describe the look you want, paste Fundlet's prompt into Claude or ChatGPT, and get a custom campaign page template that every fundraiser can reuse.
+description: Describe the look you want, paste Fundlet's prompt into Claude or ChatGPT, and save the result in Fundlet as a custom campaign page theme every fundraiser can use.
 ---
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/xs1Dw0puZ10" frameborder="0" allowfullscreen></iframe>
@@ -32,13 +33,12 @@ This is a **Preview Feature**. Let us know how it works for you.
 
 ## Step 1: Describe the Look in Fundlet
 
-1. In the Fundlet app, click **Design with Your AI** in the left menu.
+1. In the Fundlet app, click **Themes** in the left menu, then the **Design with Your AI** tab.
 2. In the box under **What should your campaign pages feel like?**, describe the look. For example: "loud and proud like a game-day poster, in our team colors, with the goal as a giant scoreboard."
 3. Not sure where to start? Click one of the sample cards, like **Game-day poster**, **Storybook**, **Journey map**, **Team wall**, **Lookbook** or **Bake-sale zine**, to fill in the box. Edit it however you like.
 4. Optionally, choose an **Example campaign**. It gives the AI a feel for your fundraisers. The template still works for every campaign.
 5. Click **Copy prompt**.
 
-You can also get here from a campaign: open it, and under **Design Options** click **Design a template with your AI**.
 
 ---
 
@@ -53,44 +53,43 @@ If you don't like the result, tell the AI what to change ("bigger product photos
 
 ---
 
-## Step 3: Create a Template in Your Theme
+## Step 3: Save the Design in Fundlet
 
-1. In Shopify, go to **Online Store → Themes → Customize**.
-2. In the page menu at the top, open **Metaobjects**, then your Fundlet campaigns.
-3. Choose **Create template** and give it a name for this design, like "Game Day".
-4. On the new template, click **Add block → Apps** and add **Fundlet Runtime**.
-5. Remove any other Fundlet blocks from this template, like the Fundlet Collection block. The Fundlet Header block can stay.
-6. Paste the AI's code into the block's **Design code** box.
-7. Click **Save**.
+1. In Fundlet, open **Themes**. The **Saved Themes** tab opens first.
+2. Under **Add a theme from your AI**, give it a name, like "Game Day", and paste the AI's code.
+3. Fundlet checks the code right away. If it says something is wrong, copy the AI's whole code block again, or tell the AI what Fundlet said.
+4. Click **Preview** to see it on a sample campaign, then click **Save**.
+5. Tick every campaign that should use the design and click **Save**.
 
-The design appears in the theme editor preview right away.
-
-### Block settings
-
-The **Fundlet Runtime** block has a few settings that control how the page behaves:
-
-- **When a shopper clicks a product**: **Show the product pop-up**, **Add it to the cart**, or **Go to the product page**. With **Add it to the cart**, products with several options, or with a required custom field, still open the pop-up so the shopper can choose.
-- **Allow participant standings**: lets the design show participants' sales and rankings.
-- **Allow supporter counts**: lets the design show how many orders each participant has.
-- **Show participant sign-up link**: lets the design link to the participant sign-up form on the campaign page.
-- **Automatically add discount code?** and **Reload page on Add to Cart?** work the same as on the Fundlet Collection block.
+You can also pick a campaign's design on its own page, under **Design Options → Fundlet Theme**. To change the design later, click **Remix with your AI** on it in **Saved Themes**, then paste the AI's new version with **Replace code**. **Undo last change** puts the previous version back.
 
 ---
 
-## Step 4: Use the Template on Your Campaigns
+## Step 4: Add the Runtime Block to Your Theme (One Time)
 
-1. In Fundlet, open a campaign that should use the design.
-2. Under **Design Options**, choose your new template under **Theme Template**.
+You only do this once. After that, every theme you save works on any campaign.
+
+1. In Fundlet, open **Themes**, and on the **Saved Themes** tab click **Add the Runtime block to my theme**. The theme editor opens on your campaign page template with the **Fundlet Runtime** block added.
+2. Remove any other Fundlet blocks from this template, like the Fundlet Collection block. The Fundlet Header block can stay.
 3. Click **Save**.
-4. Do the same for every campaign that should use it.
 
-Each campaign shows the design with its own details. To give a different fundraiser a different look, repeat these steps with a new prompt and a new template.
+### Block settings
+
+The **Fundlet Runtime** block has a few settings that work with every design:
+
+- **When a shopper clicks a product**: **Show the product pop-up**, **Add it to the cart**, or **Go to the product page**. With **Add it to the cart**, products with several options, or with a required custom field, still open the pop-up so the shopper can choose.
+- **Show leaderboard**: shows the leaderboard and participants' sales and rankings. Turn it off to hide them.
+- **Show countdown**: shows the countdown to the campaign's end date. Turn it off to hide it.
+- **Allow supporter counts**: shows how many orders each participant has.
+- **Reload page on Add to Cart?**: on by default, so the cart count is always right after a product is added. Turn it off if your theme updates its cart without a reload, like Shopify's Horizon theme.
+
+The sign-up link follows the campaign's **Show Signup Button** setting, and the discount code is applied automatically when **Use discount codes for tracking** is on in Fundlet's **Settings**.
 
 ---
 
 ## Step 5: Test It
 
-1. Preview a campaign that uses the template.
+1. Preview a campaign that uses the design.
 2. Click a product and add it to the cart. Check that the cart shows the item.
 3. Add `?p=` and a participant code to the end of the page URL, for example `?p=MAYA1`. The page should show that participant, and items added to the cart are credited to them.
 4. Go through checkout with a test order and confirm it shows up on the campaign's dashboard.
@@ -102,7 +101,7 @@ Each campaign shows the design with its own details. To give a different fundrai
 - The AI only uses data Fundlet provides: the campaign's title, story, image, colors, goal and dates, its products, and its participants. It won't invent facts like statistics or deadlines, and buying always goes through Fundlet, so orders are credited to the campaign and participant.
 - Password-protected campaigns stay hidden until the supporter enters the password. See [Password-Protected Fundraisers](/learn/password-protected-fundraisers).
 - If the design shows nothing in the theme editor, a red note in the corner explains why. Usually the pasted code was cut off. Copy it again, or ask the AI to fix it.
-- Changing your theme or switching themes can remove the template. If that happens, create it again and paste the same code.
-- Templates you made before an update keep working. To pick up new improvements, generate a fresh prompt from **Design with Your AI** and paste the new code.
+- If you switch to a different Shopify theme, repeat Step 4 once on the new theme. Your saved themes and campaign choices stay in Fundlet.
+- Designs keep working after Fundlet updates. To pick up new improvements, use **Remix with your AI** on the design.
 - For other ways to give campaigns different layouts, see [Create Custom Theme Templates](/learn/create-custom-theme-templates).
 - If you'd like help setting this up, [contact us](/contact) and we'll walk you through it.

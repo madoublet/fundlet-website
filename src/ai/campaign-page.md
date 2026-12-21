@@ -107,7 +107,8 @@ capability is `true`.
 | Capability | What it unlocks |
 |---|---|
 | `goal` | `campaign.goal` and `campaign.totalSales` for a progress visual |
-| `dates` | `campaign.startsAt` and `campaign.endsAt` for a countdown or "ends Friday" |
+| `dates` | `campaign.startsAt` and `campaign.endsAt` for "ends Friday" |
+| `countdown` | a live countdown to `campaign.endsAt` (the merchant can turn it off; then show none) |
 | `leaderboard` | `participants[].total` and `.rank` (ties share a rank; 0 sales has no rank) |
 | `progressInUnits` | Show totals as counts with `campaign.unitLabel` ("tubs"), never as money |
 | `milestones` | `campaign.milestones[]` (`{ amount, emoji, label }`) and `participants[].milestone` (the highest one reached, or `null`) |
@@ -124,17 +125,30 @@ capability is `true`.
 - `Fundlet.campaign`:
   - `title`, `descriptionHtml` (already sanitized; the only HTML you may
     insert as HTML), `image`, `logo`;
+  - `video`: `{ url, aspectRatio }` or `null`. A campaign has a video or an
+    image, not both: when `video` is set, show it with
+    `<video controls playsinline>` where the image would go, with `image` (its
+    first frame) as the `poster`, at its own aspect ratio, never cropped;
+  - `organization`: the group raising money, or `null` (then show nothing,
+    never the shop's name in its place);
   - `goal`, `totalSales`, `currency`, `unitLabel`;
   - `startsAt`, `endsAt`, `status` (`upcoming`, `live` or `ended`);
   - `milestones`, `signupUrl`, `colors`.
 - `Fundlet.participant`: the seller whose link brought the visitor (`?p=`),
-  or `null`. `{ refcode, name, image, group, … }`.
+  or `null`. `{ refcode, name, image, group, message, … }`. `message` is
+  their personal note to supporters (plain text, or `null`): show it on
+  their page as text, keeping line breaks.
 - `Fundlet.participants`: the roster, with the same fields. Never emails.
 - `Fundlet.products`:
   - `{ id, handle, title, image, price, compareAtPrice, currency, available,
     variantId, variantCount }`;
   - prices are in currency units, not cents.
-- `Fundlet.shop`: `{ name, currency, locale }`.
+- `Fundlet.collections`: `{ title, handle, image, products }` for each of
+  the campaign's collections, `products` being entries of `Fundlet.products`.
+  When there's more than one, show them as tabs or sections, in this order,
+  with the first one selected.
+- `Fundlet.shop`: `{ name, currency, locale }`. The store, which may host
+  many groups' campaigns: don't present its name as the campaign's.
 - `Fundlet.formatMoney(amount, currency?)`: format every amount with this.
   Totals and goal use `campaign.currency`; product prices use
   `product.currency`.
@@ -230,7 +244,7 @@ Write fresh copy in the campaign's voice. But every **fact** comes from the
 data: numbers, dates, names, counts, where the money goes. Never invent:
 - statistics;
 - testimonials or quotes;
-- countdowns without `dates`;
+- countdowns without `countdown`;
 - urgency the dates don't support;
 - or claims about the cause beyond `descriptionHtml`.
 
@@ -304,6 +318,8 @@ alone.
     logo 600px, products 1000px). For a different size, change the `width=`
     value already in the URL. Don't append a second one.
 - Scope every style under your block's root element id. No global styles.
+- Keep `data-fundlet-api="1"` on the block's root element: it tells Fundlet which
+  version of `window.Fundlet` the design was written for, so later updates keep it working.
 
 ## 8. Self-test before you hand over
 
@@ -342,7 +358,7 @@ Only the structure is fixed; what goes inside is yours:
   Fundlet design: <one-line concept>
   Brief: <the direction you chose and why>
 {% endcomment %}
-<div id="fundlet-design-{{ block.id }}" class="…">
+<div id="fundlet-design-{{ block.id }}" class="…" data-fundlet-api="1">
   <!-- your markup; mark buy elements with data-fundlet-product="<handle>" -->
 </div>
 <style>

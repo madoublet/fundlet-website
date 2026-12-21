@@ -1,5 +1,6 @@
 ---
 layout: page.njk
+dateModified: 2026-12-19
 title: How to Onboard Participants into a Fundlet Campaign
 description: Create a participant registration form and share a single link so participants can add themselves to your campaign — no manual entry required.
 ---
@@ -34,3 +35,15 @@ Back in the Fundlet app, open your campaign. You'll see a link that says **View 
 ## Step 3: Send the Link to Your Participants
 
 Share the link with everyone who wants to join the campaign. When they open it, they'll see the registration form where they can enter their name, email, and upload a photo. Once submitted, they're part of the campaign and Fundlet handles everything from there.
+
+---
+
+## Let Participants Add a Personal Message (Optional)
+
+Participants can write a short message for supporters, like "Thanks for helping me get to camp!". It shows on their campaign page in the Fundlet Runtime themes and the Fundlet Banner block.
+
+1. In the theme editor, select the **Fundlet Participant Form** block.
+2. Turn on **Show personal message field**.
+3. Click **Save**.
+
+Messages are plain text, up to 500 characters, and can't include links. You can also add or change a participant's message yourself in **Manage Participants**, or from the organizer dashboard when you add a participant.

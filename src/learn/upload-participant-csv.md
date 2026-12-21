@@ -2,7 +2,7 @@
 layout: page.njk
 title: How to Upload Participants via CSV
 description: Quickly add multiple participants to a campaign at once by uploading a CSV file, and send each one a welcome email with their personal link.
-dateModified: 2026-12-13
+dateModified: 2026-12-19
 ---
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jLN3QxupJEM" frameborder="0" allowfullscreen></iframe>
@@ -28,6 +28,8 @@ Jordan Smith,jordan@example.com
 ```
 
 If you use participant groups, add a `group` column and it will be filled in automatically during the upload.
+
+To give participants a personal message for their campaign page, add a `message` column. Messages are plain text only. A message with a link in it is left off, and the participant is still added.
 
 Not sure about the format? Click **Download sample CSV** in the upload dialog to get a template.
 

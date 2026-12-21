@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/onboard-participants/</loc>
-    <lastmod>2026-05-11T12:46:00.000Z</lastmod>
+    <lastmod>2026-12-19T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/onboard-campaigns/</loc>
@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/upload-participant-csv/</loc>
-    <lastmod>2026-12-13T00:00:00.000Z</lastmod>
+    <lastmod>2026-12-19T00:00:00.000Z</lastmod>
   </url>
   <url>
     <loc>https://www.fundlet.app/learn/group-participants/</loc>
@@ -405,7 +405,11 @@
     <lastmod>2026-12-13T19:23:57.000Z</lastmod>
   </url>
   <url>
+    <loc>https://www.fundlet.app/learn/campaign-page-themes/</loc>
+    <lastmod>2026-12-20T00:00:00.000Z</lastmod>
+  </url>
+  <url>
     <loc>https://www.fundlet.app/learn/design-with-your-ai/</loc>
-    <lastmod>2026-12-18T23:21:04.000Z</lastmod>
+    <lastmod>2026-12-20T00:00:00.000Z</lastmod>
   </url>
 </urlset>

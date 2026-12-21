@@ -50,7 +50,7 @@ Under **More actions**, the organizer can:
 
 - **Partner Request:** send you a request to ask a question, end the campaign, or request the payout.
 - **Download Orders CSV** and **Download Participants CSV:** export reports.
-- **Import Participants CSV:** add a whole roster at once from a CSV with a Name column, and optionally Email and Group. Participants already in the campaign are skipped.
+- **Import Participants CSV:** add a whole roster at once from a CSV with a Name column, and optionally Email, Group and Message. Participants already in the campaign are skipped.
 - **Copy Participant Onboard Link:** copy the link participants use to sign themselves up.
 
 ### Crediting orders without a participant
